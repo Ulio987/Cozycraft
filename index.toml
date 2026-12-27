@@ -4832,7 +4832,7 @@ metafile = true
 
 [[files]]
 file = "mods/zzz-cozycraft-patches-1.0.0+26.1.2.jar"
-hash = "77824e64e18fe9167d4025276147506f3defe909c4de55e1246f2bc1edd64c6e"
+hash = "ec40b426d9ee093c7f825850a355ae97940e85407795cd4e74bdf1620dc7165c"
 
 [[files]]
 file = "options.txt"
