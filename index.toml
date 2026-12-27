@@ -1330,7 +1330,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "5a1bdf411ce599f594e57d3e8bd94c245b49171aed0bf41cc86290d12195714e"
+hash = "0142fbb09970166b669f00ac6f7b0f4d4b1fc8a1c8e6ae290b4a16fc473423cb"
 
 [[files]]
 file = "config/incontrol/spawner.json"
@@ -2010,7 +2010,7 @@ hash = "3d921000b06a64ee82e58a750c211876784fcf82f0b77a03be1c0f471e85000d"
 
 [[files]]
 file = "config/paxi/datapacks/Cozycraft-QoL.zip"
-hash = "6e1cabb1be72a71af24c8096e42a54eaa8ae6f75ffe602c0f93bf1fb94b1fcca"
+hash = "0fb65e0e190362d4175a6448d76f0d74c155c82cefd492dcf69da6a7bf079dd0"
 
 [[files]]
 file = "config/paxi/datapacks/FishingLootTweak.zip"
@@ -4832,7 +4832,7 @@ metafile = true
 
 [[files]]
 file = "mods/zzz-cozycraft-patches-1.0.0+26.1.2.jar"
-hash = "ec40b426d9ee093c7f825850a355ae97940e85407795cd4e74bdf1620dc7165c"
+hash = "73b260aa8f50155c5727cf118774bae93c52ab5ac81e9b74e71832252519c59e"
 
 [[files]]
 file = "options.txt"

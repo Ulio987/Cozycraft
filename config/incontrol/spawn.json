@@ -2,10 +2,24 @@
   {
     "hostile": true,
     "dimension": "minecraft:overworld",
-    "seesky": true,
+    "minlight_sky": 1,
     "weather": "thunder",
     "mintime": 0,
     "maxtime": 12000,
     "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "firstjoin": true,
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "baby": true,
+    "healthset": 10,
+    "result": "default",
+    "continue": true
   }
 ]
