@@ -10,10 +10,10 @@
 
 - **Minecraft / Loader**: `26.1.2` / `Fabric 0.20.1`
 - **模组构成 / Mod Composition**:
-  - `314` 个 Modrinth 上游引用 (`mods/*.pw.toml`)
+  - `315` 个 Modrinth 上游引用 (`mods/*.pw.toml`)
   - `17` 个 CurseForge 上游引用 (`mode = "metadata:curseforge"`)
   - `2` 个官方 GitHub 上游直链 (`Reactive Music Cont`, `Enhanced Celestials 2: Datapack Editor`)
-  - `8` 个 Cozycraft 26.1.2 移植模组引用（指向 `Ulio987` 的 6 个公开源码/Release 仓库）
+  - `7` 个 Cozycraft 26.1.2 移植模组引用（指向 `Ulio987` 的 5 个公开源码/Release 仓库）
   - `2` 个整合包专属整合 JAR（直接内置于 `mods/` 目录，见下方说明）
 - **8 国语言完整本地化 / 8-Language Localization**:
   - 完整支持 **English (`en_us`)**、**简体中文 (`zh_cn`)**、**繁體中文 (`zh_tw`)**、**日本語 (`ja_jp`)**、**한국어 (`ko_kr`)**、**Русский (`ru_ru`)**、**Français (`fr_fr`)**、**Español (`es_es`)**。
@@ -43,8 +43,6 @@
 | [Ulio987/emf-compat-26.1.2-port](https://github.com/Ulio987/emf-compat-26.1.2-port) | GPL-3.0-only | `str-m` (`EMF Compat`: Immersive Melodies, Supplementaries & Exposure) |
 | [Ulio987/whitecap-26.1.2-port](https://github.com/Ulio987/whitecap-26.1.2-port) | MIT | `falling_colud` |
 | [Ulio987/questlog-26.1.2-port](https://github.com/Ulio987/questlog-26.1.2-port) | Apache-2.0 | `Infernal Studios` (Nekomaster1000, SwanX1, Evanbones) |
-| [Ulio987/loadingscreentips-26.1.2-port](https://github.com/Ulio987/loadingscreentips-26.1.2-port) | MIT | `UltrusBot` |
-| [Ulio987/pet-home-26.1.2-port](https://github.com/Ulio987/pet-home-26.1.2-port) | GPL-3.0 | `Alexthe666` & `yzqdev` (Cozycraft trimmed edition) |
 | [Ulio987/inventorio-26.1.2-port](https://github.com/Ulio987/inventorio-26.1.2-port) | MIT | Clean-room port inspired by `RubixDev` / `LizardOfOz` (referencing `falling_colud` & `Fix`) |
 
 ---

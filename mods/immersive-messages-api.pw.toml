@@ -1,0 +1,13 @@
+name = "Immersive Messages API"
+filename = "immersivemessages-2.0.1+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6xvrmbjn/versions/BfOAzd8l/immersivemessages-2.0.1%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "51da093caef08110862002127e714a6a034feff0e8be062965a9953e3bc5750c8d627aef0290e3393d6de0b3f2ebb5bf8d501fd30f5609fcaa8c9fa936cc06b6"
+
+[update]
+[update.modrinth]
+mod-id = "6xvrmbjn"
+version = "BfOAzd8l"

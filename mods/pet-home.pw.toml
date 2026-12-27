@@ -1,0 +1,13 @@
+name = "Pet Home"
+filename = "pet_home-1.2.0-beta.2-fabric-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/euYoe1uE/versions/Qm2Npehn/pet_home-1.2.0-beta.2-fabric-26.1.2.jar"
+hash-format = "sha512"
+hash = "87ddb5c5e3af5f7a3846ea8bdaed655771d17aae6c0443a12681407c0802a723ea8b99fb9dd4887381689657256c9e5f1845edd6b4a1fb4d1956a47719317e3a"
+
+[update]
+[update.modrinth]
+mod-id = "euYoe1uE"
+version = "Qm2Npehn"

@@ -1,8 +1,0 @@
-{
-  "corner": "BOTTOM_LEFT",
-  "changeTime": 200.0,
-  "serverLoadingTips": false,
-  "worldLoadingTips": false,
-  "pauseScreenTips": true,
-  "gameLoadingTips": false
-}

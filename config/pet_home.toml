@@ -1,27 +1,55 @@
 # pet_home 配置文件（驯养革新）
-# 本文件由模组自动维护；也可用游戏内设置界面修改（ModMenu 的配置按钮）。
-# 布尔值 true/false。
+# 本文件由模组自动维护；也可用游戏内设置界面修改（ModMenu 的配置按钮，或客户端命令 /pet_home_config）。
+# 布尔值 true/false，列表形如 ["a", "b"]。
+
+[friendly_fire]
+# owner cannot hurt pet
+protectPetsFromOwner = true
+# pet cannot hurt pet
+protectPetsFromPets = true
+# protect children animal
+protectChildren = true
+# protect pet from owner
+reflectDamage = false
+# owner cannot hurt pet
+displayHitWarning = true
+# PROTECT_TEAM_MEMBERS
+protectTeamMembers = true
+# RESPECT_TEAM_RULES
+respectTeamRules = true
+# can hurt pet item
+can_hurt_pet_item = []
+# can always hurt item
+can_hurt_all = []
+# can always hurt
+no_protection_entity = []
+# other entities that can be protected
+other_should_protect_entity = []
+# entities player cant hurt
+player_cant_hurt_entity = []
 
 [general]
-# Enable wander, stay and follow orders.
+# true if wolves, cats, parrots, foxes, axolotls, etc can be set to wander, sit or follow
 trinary_command_system = true
-# Allow pets bound to a bed to respawn the next morning.
-pet_bed_respawns = true
-# Ravagers avoid nearby rabbits.
-rabbits_scare_ravagers = false
-# Protect pets, friendly teams and passive babies from friendly fire. Sneak to bypass.
-disable_friendly_fire = true
-# Log pet bed respawn diagnostics.
-debug_mode = false
-
-[tameable]
-# Tame axolotls with tropical fish.
+# true if axolotls are fully tameable (axolotl must be tamed with tropical fish)
 tameable_axolotls = true
-# Enable pet orders and beds for tamed horses and their relatives.
+# true if horses, donkeys, llamas, etc can use pet orders and pet beds
 tameable_horse = true
-# Foxes that trust a player can use pet orders and beds.
+# true if foxes are fully tameable (fox must be tamed with sweet berries)
 tameable_fox = true
-# Tame rabbits with hay blocks.
+# true if rabbits are fully tameable (tame with hay blocks)
 tameable_rabbit = true
-# Tame frogs with items in the tame_frogs_with tag.
+# true if frogs are fully tameable (frog must be tamed with spider eyes)
 tameable_frog = true
+# true if mobs can respawn in pet beds the next morning after they die
+pet_bed_respawns = true
+# true if rabbits scare ravagers like they used to do
+rabbits_scare_ravagers = false
+# true if aiming the crosshair at your pet shows the pet info overlay
+petInfoOverlay = true
+# true if the pet info overlay is only shown while holding shift (default: shown whenever the crosshair is on your pet)
+petInfoOverlayRequireShift = false
+# true if the pet info overlay is shown even when Jade is installed
+petInfoOverlayIgnoreJade = false
+# enable debug logs for troubleshooting (key systems print diagnostic info when on)
+debugMode = false

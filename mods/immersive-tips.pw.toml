@@ -1,0 +1,13 @@
+name = "Immersive Tips"
+filename = "immersivetips-2.0.0+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FyiLzCSu/versions/93P9QBNW/immersivetips-2.0.0%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "dee2b4990e09cd24d4f93e0ab43a14ec579baa55e729b2d39b6d7f655b3f8a4c030d2e83c58953b2a4332f9cc3b63d43b37d7b666903fdf0701c9739b76b8963"
+
+[update]
+[update.modrinth]
+mod-id = "FyiLzCSu"
+version = "93P9QBNW"

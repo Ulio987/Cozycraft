@@ -1277,6 +1277,10 @@ file = "config/immersiveoverlays.json"
 hash = "4a2e96f99cee8282f9f8ec4a7bd26314fc9a687a5189f76e1b82d3bef26911f8"
 
 [[files]]
+file = "config/immersivetips-client.toml"
+hash = "7aa948d1cfd0fff16890842f9090dc8d8363b8296aa47ab4ad62858dbc700a10"
+
+[[files]]
 file = "config/immersiveui-client.json5"
 hash = "e9131efa146d9a6d5b414302868096709fb29a9c0ff29809e6817d3e78a41f2b"
 
@@ -1491,10 +1495,6 @@ hash = "26e995e3f111c91c9ad92119a9fe92fc3814942498f5b43dc544f7b31dc5f643"
 [[files]]
 file = "config/livingwind-common-fabric.json"
 hash = "daf5c748691b897ae86bad9333cb3ad4212a07b5293852fe7207113224cdefc2"
-
-[[files]]
-file = "config/loadingscreentips.json"
-hash = "3d4c2dea0928e675d30a6b69946fe0ba64661a3ed461e80a51dd6d66e184bdd6"
 
 [[files]]
 file = "config/macos_input_fixes.txt"
@@ -2074,7 +2074,7 @@ hash = "d13554d089c1a3664eb87b4a91e4b22421c700efeb3e78302394fe52ac013496"
 
 [[files]]
 file = "config/pet_home.toml"
-hash = "1fc214c766562883df1e3b6c16bf110e4fc1c8aa2e444f0ad33b89c758c3c598"
+hash = "26cf076613a9d9ec6ce6cf7374da8eecadc15114aa05de7f40041ef012f12fd4"
 
 [[files]]
 file = "config/pfm.json"
@@ -3901,6 +3901,11 @@ hash = "cf3f26a455da3e1658c2d3ab4e12958d50ebe1b3be9b7c9d371e190be5659a7f"
 metafile = true
 
 [[files]]
+file = "mods/immersive-messages-api.pw.toml"
+hash = "32cbf2f2cc409dec6dc3be3b7e60bc354440ff09258e09ece5da5ed15a075ed2"
+metafile = true
+
+[[files]]
 file = "mods/immersive-overlays.pw.toml"
 hash = "c4e8157f6089967bbfc4a42fc14176b7db9dd7c2bf97100f6a2867e937ac8b6d"
 metafile = true
@@ -3908,6 +3913,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-structures.pw.toml"
 hash = "cb2560eaf8c0c553fa68d9e5e9b79044cdd185759b3e5dde12a1d5cdf7f60f07"
+metafile = true
+
+[[files]]
+file = "mods/immersive-tips.pw.toml"
+hash = "7410e1f91cce8ee2d580cc6bdaffc35870675954645197fb96f84bb57ccd9cac"
 metafile = true
 
 [[files]]
@@ -4023,11 +4033,6 @@ metafile = true
 [[files]]
 file = "mods/living-wind.pw.toml"
 hash = "e1865688556d0a7657e414e8c0efc512023c775ecdf3a98c9ef4ce5e98a13f45"
-metafile = true
-
-[[files]]
-file = "mods/loadingscreentips-26.1.2-port.pw.toml"
-hash = "fe7f2ac85b9e616882109730e32d4a2d1b39e8bdf31e58ac9b75dcb90ea2a589"
 metafile = true
 
 [[files]]
@@ -4256,8 +4261,8 @@ hash = "2a66f40dbb88bb8b93add7c8f9b02865db1819a7d7fc237c52f621375d44ded8"
 metafile = true
 
 [[files]]
-file = "mods/pet-home-26.1.2-port.pw.toml"
-hash = "e3f03153f90da02c73663f352792e27cab16e0408d7a8a92da7bb98656e46568"
+file = "mods/pet-home.pw.toml"
+hash = "5794c6a9e4d9197ac230f5a7183692a499a33f3bb853ed4b3c6869544683d17a"
 metafile = true
 
 [[files]]
@@ -4827,7 +4832,7 @@ metafile = true
 
 [[files]]
 file = "mods/zzz-cozycraft-patches-1.0.0+26.1.2.jar"
-hash = "acd80a16b6f42d1c49712882bd7e5e37dbe61a4e1d13279138042105d30c4c0e"
+hash = "77824e64e18fe9167d4025276147506f3defe909c4de55e1246f2bc1edd64c6e"
 
 [[files]]
 file = "options.txt"
@@ -4847,7 +4852,7 @@ hash = "f3ea6eb648f49d025f12ada324c993b733221d135164f26b2f43cc4338d6f2ec"
 
 [[files]]
 file = "resourcepacks/Cozycraft Patcher.zip"
-hash = "b64a492908eb0dfbb143510e7726771ea2f207602f7a8e24d1b979e0a8ea7552"
+hash = "29ac4965f3eabdb933532a3312877df69a1ecab3652af83e6a83c587018d86c4"
 
 [[files]]
 file = "resourcepacks/Cozycraft UI Click Split.zip"
