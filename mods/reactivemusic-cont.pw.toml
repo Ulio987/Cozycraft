@@ -1,0 +1,8 @@
+name = "Reactive Music Cont"
+filename = "reactivemusic-cont-1.3.2+26.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/KevBelisle/ReactiveMusic-Cont/releases/download/v1.3.2%2B26.1/reactivemusic-cont-1.3.2+26.1.jar"
+hash-format = "sha512"
+hash = "f25a9283760ab9439e9c151208049e51043ea54cf8becbbb7440c68d93afcff1317683d8b33022661e4d1f5a9bf6795eb64e512e89a5ae246ee0c449eafab6e2"

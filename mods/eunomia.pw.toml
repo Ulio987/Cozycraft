@@ -1,0 +1,13 @@
+name = "Eunomia"
+filename = "eunomia-fabric-0.3.19+mc-26.1.0-2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BvzQw4wL/versions/GkXMAbEw/eunomia-fabric-0.3.19%2Bmc-26.1.0-2.jar"
+hash-format = "sha512"
+hash = "0e3ffea0c08023a02462762b8e744fc16451718cc771735b5986177171f3d884806797061db1ec84bec73720da3c64b91603214429ad6e825059084ca428e91b"
+
+[update]
+[update.modrinth]
+mod-id = "BvzQw4wL"
+version = "GkXMAbEw"

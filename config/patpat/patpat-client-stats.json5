@@ -1,0 +1,16 @@
+{
+  "totalPatsCounter": {
+    "pats": 295
+  },
+  "entities": {
+    "minecraft:sheep": {
+      "pats": 14
+    },
+    "minecraft:pig": {
+      "pats": 155
+    },
+    "minecraft:wolf": {
+      "pats": 123
+    }
+  }
+}

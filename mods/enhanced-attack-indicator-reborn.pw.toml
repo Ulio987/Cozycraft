@@ -1,0 +1,13 @@
+name = "Enhanced Attack Indicator Reborn"
+filename = "enhanced_attack_indicator_reborn-1.2.1+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/u7RNAqe4/versions/f5tpxOUa/enhanced_attack_indicator_reborn-1.2.1%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "384f7a0d1c725ee87ff8b607bbe76e480a142ba72248ebc4b94ecbc17c742b24195a0be6ad8bad0abaa6568da9a1a27d9e28d908daffc51ef7a09c714aed1f1a"
+
+[update]
+[update.modrinth]
+mod-id = "u7RNAqe4"
+version = "f5tpxOUa"

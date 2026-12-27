@@ -1,0 +1,36 @@
+{
+  "matchAny": ["eclipse"],
+  "file": "block.properties",
+  "skipIfPresentAnywhere": true,
+  "removeTokens": {
+    "block.81": [
+      "biomesoplenty:toadstool"
+    ],
+    "block.82": [
+      "snow_layers_5_8_entry",
+      "minecraft:snow_block",
+      "minecraft:moss_block"
+    ],
+    "block.409": [
+      "snow_1_4_entry"
+    ]
+  },
+  "appendTokens": {
+    "block.54": [
+      "%rusticdelight:swayable",
+      "rusticdelight:bell_peppers",
+      "rusticdelight:pale_bell_peppers",
+      "rusticdelight:dark_bell_peppers",
+      "rusticdelight:coffee",
+      "rusticdelight:cotton",
+      "rusticdelight:wild_bell_peppers",
+      "rusticdelight:wild_pale_bell_peppers",
+      "rusticdelight:wild_dark_bell_peppers",
+      "rusticdelight:wild_coffee",
+      "rusticdelight:wild_cotton"
+    ],
+    "block.87": [
+      "biomesoplenty:toadstool"
+    ]
+  }
+}

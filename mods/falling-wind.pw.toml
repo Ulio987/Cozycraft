@@ -1,0 +1,13 @@
+name = "Falling Wind"
+filename = "fallingwind-fabric-1.0.3+26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/noBoACg0/versions/39QHisq1/fallingwind-fabric-1.0.3%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "407e4bac3cbbaa87b91430c6fcb38370e01b2de150eaaa79e0d61148bc5342d3f7ad79bb12461b9e952217aad8558f881abe1891bbb125d2a294e8e3e8971738"
+
+[update]
+[update.modrinth]
+mod-id = "noBoACg0"
+version = "39QHisq1"

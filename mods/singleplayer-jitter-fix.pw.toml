@@ -1,0 +1,13 @@
+name = "Singleplayer Jitter Fix"
+filename = "smooth_animations-26.1.2-1.10.0-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NS2sNyIP/versions/BzGDws4B/smooth_animations-26.1.2-1.10.0-fabric.jar"
+hash-format = "sha512"
+hash = "40cd1c9506a302f3d4a080efa32942ac258eb7806e9279b123f62e9e2de89544eb4714cc7e2a8f7d4d5c75c996526e9c241925cbeea16d437069338062768485"
+
+[update]
+[update.modrinth]
+mod-id = "NS2sNyIP"
+version = "BzGDws4B"

@@ -1,0 +1,6 @@
+#Adds color and climate fix for Terralith.
+[es_x_terralith]
+	#Enable compat package es_x_terralith
+	Enable = true
+	#This package will be loaded first [Not use in Fabric].
+	PriorityLoading = false

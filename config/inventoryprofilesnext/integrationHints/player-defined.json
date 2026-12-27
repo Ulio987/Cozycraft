@@ -1,0 +1,61 @@
+{
+    "net.minecraft.class_490": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "bottom": -12
+            },
+            "SORT": {
+                "horizontalOffset": 13
+            }
+        }
+    },
+    "io.github.mortuusars.exposure.client.gui.screen.ItemRenameScreen": {
+        "ignore": true,
+        "buttonHints": {
+            "SORT": {
+                "horizontalOffset": 2
+            }
+        }
+    },
+    "io.github.mortuusars.exposure.client.gui.screen.LightroomScreen": {
+        "ignore": true,
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": -1
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 12,
+                "top": 109
+            },
+            "SORT": {
+                "horizontalOffset": 13,
+                "top": 109
+            }
+        }
+    },
+    "io.github.mortuusars.exposure.world.inventory.LightroomMenu": {
+        "ignore": true
+    },
+    "io.github.mortuusars.exposure.client.gui.screen.camera.CameraAttachmentsScreen": {
+        "ignore": true
+    },
+    "io.github.mortuusars.exposure.world.inventory.CameraInHandAttachmentsMenu": {
+        "ignore": true
+    },
+    "io.github.mortuusars.exposure.world.inventory.ItemRenameMenu": {
+        "ignore": true
+    },
+    "immersive_aircraft.client.gui.VehicleScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "bottom": 3
+            }
+        }
+    },
+    "io.ejekta.bountiful.client.BoardScreen": {
+        "ignore": true
+    },
+    "io.ejekta.bountiful.content.gui.BoardScreenHandler": {
+        "ignore": true
+    }
+}

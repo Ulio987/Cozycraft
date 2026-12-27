@@ -1,0 +1,13 @@
+name = "Pulse Trims"
+filename = "pulse-trims-2.0.0-fabric-26.1.x.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5YOjKSuq/versions/KozpZVga/pulse-trims-2.0.0-fabric-26.1.x.jar"
+hash-format = "sha512"
+hash = "4f4735d5d4b15e72395be00012bda5eaf91dc427d370047557964da0b5c6aef67533b7669b1bfa5cbc6a1b42588da8f159f2c78f8fcea86398104bb871a31013"
+
+[update]
+[update.modrinth]
+mod-id = "5YOjKSuq"
+version = "KozpZVga"

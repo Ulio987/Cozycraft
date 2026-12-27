@@ -1,0 +1,13 @@
+name = "JustEnoughCharacters"
+filename = "jecharacters-26.1.2-fabric-5.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/I7k4B65h/versions/DaxnyssQ/jecharacters-26.1.2-fabric-5.1.0.jar"
+hash-format = "sha512"
+hash = "31f0c84f06c24509672058e706273e30b4ff33f1448294e956ce17a9de5b7044b54ee9e215c1b97027a227697e1a759d8262a9cd56ed98f8bed8a620d4f32984"
+
+[update]
+[update.modrinth]
+mod-id = "I7k4B65h"
+version = "DaxnyssQ"

@@ -1,0 +1,28 @@
+{
+  "title": "cozycraft.questlog.quest.end_compass_intro.title",
+  "description": "cozycraft.questlog.quest.end_compass_intro.desc",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "end_compass",
+  "sort_order": 0,
+  "completed_sound": "minecraft:ui.toast.in",
+  "objectives": [
+    {
+      "type": "questlog:entity_approach",
+      "name": "cozycraft.questlog.quest.end_compass_intro.obj.0",
+      "entity": "minecraft:wandering_trader",
+      "range": 5,
+      "translatable": true
+    }
+  ],
+  "prerequisites": [],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:compass",
+      "count": 1
+    }
+  ],
+  "translatable": true
+}

@@ -1,0 +1,13 @@
+name = "Grand Teleport (GTP)"
+filename = "grand-teleport-26.1.2-build252.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LPdgJJ0B/versions/SPsoDrq5/grand-teleport-26.1.2-build252.jar"
+hash-format = "sha512"
+hash = "ccd2bfc8d0f329f680271a997cc4e08260492661ff87a4e79d5bdf41970a9a386a4dce5c4570914bf6b8b14f5df833453472670bbcce44ab7e8bd40a99499537"
+
+[update]
+[update.modrinth]
+mod-id = "LPdgJJ0B"
+version = "SPsoDrq5"

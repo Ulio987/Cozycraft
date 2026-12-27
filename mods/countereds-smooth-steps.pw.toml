@@ -1,0 +1,13 @@
+name = "Countered's Smooth Steps"
+filename = "Smooth Steps v1.2.0-26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5VSZqDK0/versions/mQGGg6yN/Smooth%20Steps%20v1.2.0-26.1.2.jar"
+hash-format = "sha512"
+hash = "1a7bca69865e966bcf3d06c91cbee336847d158bfc501fab9341277347bc7414077150a209802fa16b3af321ffa5f42c1bf17d27fdfb38797faf97b05973a5ea"
+
+[update]
+[update.modrinth]
+mod-id = "5VSZqDK0"
+version = "mQGGg6yN"

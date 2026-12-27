@@ -1,0 +1,13 @@
+name = "Mizuno Better Leaves"
+filename = "Mizuno Better Leaves 2.7.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aLVbJPY1/versions/8d1Knooo/Mizuno%20Better%20Leaves%202.7.zip"
+hash-format = "sha512"
+hash = "948cc067f6c7eff9ca6498fb6192093732f799ad5d85f527f7611a96cd73870d09186cfb1a9bd8c7712061ffefb2241dabb6f003588844329af0b4f56bc41876"
+
+[update]
+[update.modrinth]
+mod-id = "aLVbJPY1"
+version = "8d1Knooo"

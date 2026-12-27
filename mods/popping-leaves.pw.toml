@@ -1,0 +1,13 @@
+name = "Popping Leaves"
+filename = "snappy_leaf_decay-0.2.0-26.1.2-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9beac523910d8a5830825ab23bd493679399565b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10110179
+project-id = 1824283

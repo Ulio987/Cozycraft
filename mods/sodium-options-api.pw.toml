@@ -1,0 +1,13 @@
+name = "Sodium Options API"
+filename = "sodium_options_api-2.2.0+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Es5v4eyq/versions/WLMjpwmy/sodium_options_api-2.2.0%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "7f6acbf6901b2e2a3c8c7e21f9a095ae0861c16fb2b29cc6aa3d0763062403a53cd9895c645f839eae0ab685b1602eca80590d83b60ecb0e708500f8246a6dd8"
+
+[update]
+[update.modrinth]
+mod-id = "Es5v4eyq"
+version = "WLMjpwmy"

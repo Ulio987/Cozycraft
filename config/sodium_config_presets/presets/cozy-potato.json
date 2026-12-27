@@ -1,0 +1,19 @@
+{
+  "name": "土豆",
+  "order": -3,
+  "options": {
+    "sodium:general.render_distance": 5,
+    "sodium:quality.clouds": "OFF",
+    "sodium:quality.particles": "MINIMAL",
+    "sodium:quality.ao": true,
+    "sodium:quality.biome_blend": 0,
+    "sodium:quality.entity_distance": 50,
+    "sodium:quality.entity_shadows": false,
+    "iris:shadow_distance": 4,
+    "voxy:render_distance": 32,
+    "obe:block_entity_render_distance": 24
+  },
+  "shaders": {
+    "enabled": false
+  }
+}

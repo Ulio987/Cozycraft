@@ -1,0 +1,13 @@
+name = "Mizuno x Fresh Animations"
+filename = "Mizuno-x-Fresh-Animations-5.3-26.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DCF67rmr/versions/uYNPLl8E/Mizuno%20x%20Fresh%20Animations%205.3%20%2826.1%2B%29.zip"
+hash-format = "sha512"
+hash = "7ed4afbfdadee27851718d7f006d1e7ec7c123d9fd97a1f747557e44f5f793e4403f195f33d94ac183f0f5ef29a43932025ef1ff67559cc2130318f2cf3cd9ac"
+
+[update]
+[update.modrinth]
+mod-id = "DCF67rmr"
+version = "uYNPLl8E"

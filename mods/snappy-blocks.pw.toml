@@ -1,0 +1,13 @@
+name = "Snappy Blocks"
+filename = "snappy_blocks-0.0.88-26.1.2-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d60e3e18ffe416f9fa122b203daad79462bc4a96"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10065980
+project-id = 1779874

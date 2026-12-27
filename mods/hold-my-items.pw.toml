@@ -1,0 +1,13 @@
+name = "Hold My Items"
+filename = "holdmyitems-6.0.1-fabric-26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AP8rDDLS/versions/4sMi0bWE/holdmyitems-6.0.1-fabric-26.1.jar"
+hash-format = "sha512"
+hash = "2f661da716dc157e046f6399b17368c5d0cf9f4c548c30e0481e28d328db7d094a5bdea0c505e477ce4bac7f78fd5b7accfa77bf7cf0be45f3376f783c7b1aa1"
+
+[update]
+[update.modrinth]
+mod-id = "AP8rDDLS"
+version = "4sMi0bWE"

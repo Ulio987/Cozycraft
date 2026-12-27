@@ -1,0 +1,45 @@
+{
+  "rain": {
+    "density": 0.70100003,
+    "opacity": 0.5
+  },
+  "vertical_fog_after_rain": {
+    "enabled": false
+  },
+  "splatter": {},
+  "skittering_dust": {},
+  "smoke": {
+    "enabled": false
+  },
+  "heavy_snow": {
+    "windStrength": 0.0
+  },
+  "vertical_fog": {
+    "enabled": false
+  },
+  "streak": {},
+  "fog_after_rain": {
+    "enabled": false
+  },
+  "shrub": {
+    "enabled": false
+  },
+  "ripple": {
+    "density": 0.70400006,
+    "opacity": 0.5
+  },
+  "snow": {
+    "windStrength": 1.0E-4,
+    "gravity": 0.06
+  },
+  "heavy_rain": {
+    "density": 0.0,
+    "opacity": 0.66999996,
+    "animateSprites": true
+  },
+  "dust": {},
+  "dust_haze": {},
+  "fog": {
+    "enabled": false
+  }
+}

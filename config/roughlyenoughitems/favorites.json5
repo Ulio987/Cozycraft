@@ -1,0 +1,16 @@
+{
+	"favorites": [
+		"{mode:\"MORN\",type:\"roughlyenoughitems:time\"}",
+		"{mode:\"NOON\",type:\"roughlyenoughitems:time\"}",
+		"{mode:\"EVENING\",type:\"roughlyenoughitems:time\"}",
+		"{mode:\"NIGHT\",type:\"roughlyenoughitems:time\"}",
+		"{type:\"roughlyenoughitems:weather\",weather:\"RAIN\"}",
+		"{type:\"roughlyenoughitems:weather\",weather:\"CLEAR\"}",
+		"{type:\"roughlyenoughitems:weather\",weather:\"THUNDER\"}",
+		"{data:{type:\"minecraft:item\",value:{count:1,id:\"minecraft:chest\"}},type:\"roughlyenoughitems:entry_stack\"}"
+	],
+	"hiddenFavorites": [],
+	"displays": [
+		"{DisplayHistoryCategory:\"minecraft:plugins/tag\",DisplayHistoryContains:0b,DisplayHistoryUUID:\"c7db1f5b-4a79-4026-b9b2-a5153099554d\"}"
+	]
+}

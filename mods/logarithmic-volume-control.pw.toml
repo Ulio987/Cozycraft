@@ -1,0 +1,13 @@
+name = "Logarithmic Volume Control"
+filename = "logarithmic-volume-control-1.0.0-26.1-snapshot-1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fPJLcvRR/versions/dOyH0UdW/logarithmic-volume-control-1.0.0-26.1-snapshot-1.jar"
+hash-format = "sha512"
+hash = "2b4a26bff2f263aab015c96a9b03b9a40695bc8fcf1c73ab0b64486b838b7b060a4936741ca833d413eb0a07726353109758be618594c44c985529061d93cec8"
+
+[update]
+[update.modrinth]
+mod-id = "fPJLcvRR"
+version = "dOyH0UdW"

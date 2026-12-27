@@ -1,0 +1,84 @@
+{
+  "spritePrefix": "mallard_duck",
+  "flyingFrames": 2,
+  "ticksPerFlapFrame": 2,
+  "quadSize": 1.0,
+  "flockGroup": "duck",
+  "canPerch": true,
+  "restsOnWater": true,
+  "requiresShallowWater": true,
+  "maxWaterDepth": 10,
+  "perchHeightOffset": 0.3,
+  "biomeList": {
+    "entries": [
+      "#c:is_beach",
+      "minecraft:plains",
+      "minecraft:river",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "isWhitelist": true
+  },
+  "blockList": {
+    "entries": [
+      "minecraft:water"
+    ],
+    "isWhitelist": true
+  },
+  "weight": 8,
+  "maxCount": 20,
+  "spawnChance": 1.0,
+  "dayOnly": true,
+  "minGroupSize": 5,
+  "maxGroupSize": 10,
+  "songSound": "worldalive:bird.duck.song",
+  "songChance": 0.01,
+  "callCap": 2,
+  "callClusterRadius": 20.0,
+  "songWhileFlying": false,
+  "songVolume": 1.0,
+  "songPitch": 1.0,
+  "flapSound": "worldalive:bird.default.flap",
+  "flapVolume": 0.7,
+  "flapPitch": 1.0,
+  "startledSound": "worldalive:bird.default.startled",
+  "startledVolume": 1.0,
+  "startledPitch": 1.0,
+  "soundRange": 80.0,
+  "pitchVariance": 0.15,
+  "volumeVariance": 0.1,
+  "reactionDistance": 8,
+  "reactionSpeed": 20,
+  "despawnDistance": 96,
+  "blockAvoidanceDistance": 8,
+  "blockAvoidanceFactor": 0.1,
+  "separationDistance": 2,
+  "separation": 0.01,
+  "flockRange": 12,
+  "alignment": 0.03,
+  "cohesion": 0.001,
+  "maxSpeed": 0.7,
+  "minSpeed": 0.2,
+  "flyingTime": 50,
+  "perchedTime": 3000,
+  "landingTime": 200,
+  "landingResponsiveness": 0.01,
+  "flightHeightLimit": 10,
+  "flightHeightLimitFactor": 0.005,
+  "flightRandomness": 0.03,
+  "seasonal": {
+    "spring": 1.0,
+    "summer": 1.0,
+    "autumn": 0.8,
+    "winter": 0.0
+  },
+  "migration": {
+    "flyover": true,
+    "formation": "vee",
+    "altitude": 40,
+    "flockSize": [
+      6,
+      12
+    ]
+  }
+}

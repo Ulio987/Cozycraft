@@ -1,0 +1,26 @@
+# Cerulean common config
+
+# Enables debug logs. Will reduce performance.
+debug_mode = false
+
+# Makes advancement checks run less often.
+enable_skip_ticks = true
+
+# Cancels advancement checks when stacks become empty.
+ignore_triggers_for_emptied_stacks = true
+
+# Cancels advancement checks when stack size decreases.
+ignore_triggers_for_decreased_stacks = true
+
+# Skips full inventory scans when multi-item predicates cannot match.
+optimize_multiple_predicate_trigger = true
+
+# Avoids initial slot listener advancement bursts when opening containers.
+initialize_inventory_last_slots = true
+
+# Skips checks when increased stack size cannot pass advancement thresholds.
+optimize_triggers_for_increased_stacks = true
+
+# Checks count bounds before expensive item predicate matching.
+check_count_before_item_predicate_match = true
+

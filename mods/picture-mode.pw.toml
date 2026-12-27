@@ -1,0 +1,13 @@
+name = "Picture Mode"
+filename = "picturemode-fabric-1.1.9+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kFU5UCQz/versions/g9mVMfqO/picturemode-fabric-1.1.9%2B26.1.jar"
+hash-format = "sha512"
+hash = "e82e55f12291fa8686fd14611135093ecd7f07c9263bc9247db44316fba12583ce190ceead34def6724dc853994a6771f7f42762b4933712ce475b7858ae1504"
+
+[update]
+[update.modrinth]
+mod-id = "kFU5UCQz"
+version = "g9mVMfqO"

@@ -1,0 +1,13 @@
+name = "Always Eat"
+filename = "always_eat-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yasvseig/versions/Cgs0UZQA/always_eat-2.1.1.jar"
+hash-format = "sha512"
+hash = "2295cb6d8eef340bc9b8f8a62e8af7eaad0a39ef58fd8c3c0fd575384375166323be0a383c96e7e9f485e5d4e72bf278130b210768cf0b3c858955095143a402"
+
+[update]
+[update.modrinth]
+mod-id = "yasvseig"
+version = "Cgs0UZQA"

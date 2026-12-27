@@ -1,0 +1,72 @@
+{
+    "dev.ulio.inventorio.client.InventorioScreen": {
+        "playerSideOnly": true,
+        "buttonHints": {
+            "SORT": {
+                "horizontalOffset": 24
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 59,
+                "bottom": 63
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 59,
+                "bottom": 63
+            },
+            "SORT_PLAYER": {
+                "horizontalOffset": 59,
+                "bottom": 51
+            },
+            "SORT_COLUMNS_PLAYER": {
+                "horizontalOffset": 59,
+                "bottom": 51
+            },
+            "SORT_ROWS_PLAYER": {
+                "horizontalOffset": 59,
+                "bottom": 51
+            },
+            "CONTINUOUS_CRAFTING": {
+                "horizontalOffset": 2
+            },
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 24
+            }
+        }
+    },
+    "dev.ulio.inventorio.client.CreativeInventorioScreen": {
+        "playerSideOnly": true,
+        "buttonHints": {
+            "SORT": {
+                "horizontalOffset": 23,
+                "bottom": -1
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 59,
+                "bottom": 63
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 59,
+                "bottom": 63
+            },
+            "SORT_PLAYER": {
+                "horizontalOffset": 59,
+                "bottom": 51
+            },
+            "SORT_COLUMNS_PLAYER": {
+                "horizontalOffset": 59,
+                "bottom": 51
+            },
+            "SORT_ROWS_PLAYER": {
+                "horizontalOffset": 59,
+                "bottom": 51
+            },
+            "CONTINUOUS_CRAFTING": {
+                "horizontalOffset": 2
+            },
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 23,
+                "bottom": -1
+            }
+        }
+    }
+}

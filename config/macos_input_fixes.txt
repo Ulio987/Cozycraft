@@ -1,0 +1,9 @@
+trackpadSensitivity:20.0
+reverseHotbarScrolling:false
+reverseScrolling:false
+momentumScrolling:false
+interfaceSmoothScroll:false
+disableCtrlClickFix:false
+lockScrollWhileAttacking:false
+useP3ColorSpace:false
+groupDiscreteScrolls:false

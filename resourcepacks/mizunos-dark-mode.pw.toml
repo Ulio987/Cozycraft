@@ -1,0 +1,13 @@
+name = "Mizuno's Dark Mode"
+filename = "Mizuno's Dark Mode.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mAfYDrOW/versions/rNNPo6rO/Mizuno%27s%20Dark%20Mode.zip"
+hash-format = "sha512"
+hash = "1cc112cc8c290f957ae5fc9708a225519b8fe4053cc95e7d65dbeb26a96614bf252af1cb7912fdd0896e6eba86959dbf4cb18b9cd5ac6291d93b8546e906900a"
+
+[update]
+[update.modrinth]
+mod-id = "mAfYDrOW"
+version = "rNNPo6rO"

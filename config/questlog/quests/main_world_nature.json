@@ -1,0 +1,22 @@
+{
+  "title": "cozycraft.questlog.quest.main_world_nature.title",
+  "description": "cozycraft.questlog.quest.main_world_nature.desc",
+  "icon": {
+    "item": "eclipticseasons:calendar"
+  },
+  "chapter": "main",
+  "sort_order": 4,
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "levels": false
+    }
+  ],
+  "right_panel_width": 100,
+  "translatable": true
+}

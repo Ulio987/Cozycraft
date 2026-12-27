@@ -1,0 +1,13 @@
+name = "Exposure-Unofficial Port"
+filename = "exposure-fabric-1.9.18-port.3+mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WV2z0JXp/versions/2ZzQiYDl/exposure-fabric-1.9.18-port.3%2Bmc26.1.2.jar"
+hash-format = "sha512"
+hash = "87e76b219cb20b9856efce06021b393b35b9973cf6caba0328e8f964077770205187fde40d6f99f584e19a7b97f390e05542c4e5e2d4c4af14813f00c15818da"
+
+[update]
+[update.modrinth]
+mod-id = "WV2z0JXp"
+version = "2ZzQiYDl"

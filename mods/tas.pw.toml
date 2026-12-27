@@ -1,0 +1,13 @@
+name = "Take a Seat!"
+filename = "takeaseat-1.0.4-26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gg7qMzxE/versions/LF3a50SG/takeaseat-1.0.4-26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "1cbece3d2bf54568279defee2c63ba346be68a0672c46d8bb10005bc25aa363ecd25ff5867b05a2585fc6704b5f7231adebdfe72209c6debf834a7f36dcd3940"
+
+[update]
+[update.modrinth]
+mod-id = "Gg7qMzxE"
+version = "LF3a50SG"

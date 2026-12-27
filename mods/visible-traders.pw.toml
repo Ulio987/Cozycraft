@@ -1,0 +1,13 @@
+name = "Visible Traders"
+filename = "Visible Traders-2.4.0-universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AhllI99f/versions/FJtHZc7C/Visible%20Traders-2.4.0-universal.jar"
+hash-format = "sha512"
+hash = "6731e7d4ace64cfc9d03009414b6b9ddba268efa749503c3dd59ae48aa286f4bb206c14567d2bd8c177e6672cd349436286196f9199de022499187a6a935e9ae"
+
+[update]
+[update.modrinth]
+mod-id = "AhllI99f"
+version = "FJtHZc7C"

@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "debugLog": true,
+  "useNativeToast": false,
+  "bannerDurationMs": 8002,
+  "bannerFadeMs": 803,
+  "bannerTopMargin": 6,
+  "bannerPaddingX": 8,
+  "bannerPaddingY": 4,
+  "bannerBackgroundColor": "#B4000000",
+  "bannerTextColor": "#FFFFFFFF",
+  "showOutsideWorld": true,
+  "showInPauseMenu": true,
+  "hideInPauseSubScreens": true,
+  "postLoadDelayMs": 1067,
+  "unmuteNotice": true,
+  "unmuteNoticeCooldownMs": 900,
+  "style": "BANNER",
+  "vanillaToastRewriteSongName": true,
+  "bannerOnlyOnSongChange": true
+}

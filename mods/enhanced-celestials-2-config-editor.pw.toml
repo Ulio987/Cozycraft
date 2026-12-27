@@ -1,0 +1,8 @@
+name = "Enhanced Celestials 2: Datapack Editor"
+filename = "Enhanced-Celestials-2-Config-Editor-Fabric-26.1.2-3.0.3.1.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/CorgiTaco-MC/Enhanced-Celestials-2/main/experimental_datapack_editor/26.1.2/Enhanced-Celestials-2-Config-Editor-Fabric-26.1.2-3.0.3.1.jar"
+hash-format = "sha512"
+hash = "ef25e1d41faec8087c693320505d587c6026098dec1accfb70e1fcb829ade154f4e94145366b94bfec13bd33710f9ceac0895fffa2e1a39f1a30418e9fa5714e"

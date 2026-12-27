@@ -1,0 +1,138 @@
+{
+  "enabled": true,
+  "blocksAs3D": true,
+  "particles": true,
+  "particleLimit": 1350,
+  "twoHandedMaps": false,
+  "debugInfo": false,
+  "modelPartsItems": true,
+  "animationSpeed": 1.0,
+  "categoryTuning": {
+    "tools": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "items": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    }
+  },
+  "itemTuning": {
+    "farmersdelight:cutting_board": {
+      "x": 0.0,
+      "y": 0.09,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "livingwind:balloon": {
+      "x": 0.0,
+      "y": 0.28,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.02
+    },
+    "backpacked:backpack_dock": {
+      "x": -0.04,
+      "y": -0.1,
+      "z": -0.02,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.4000000000000001
+    },
+    "animal_feeding_trough:feeding_trough": {
+      "x": 0.0,
+      "y": 0.07,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    }
+  },
+  "offHandCategoryTuning": {
+    "items": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "tools": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    }
+  },
+  "offHandItemTuning": {},
+  "mainHand": {
+    "arm": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "item": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "emptyArm": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    }
+  },
+  "offHand": {
+    "arm": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "item": {
+      "x": 0.0,
+      "y": 0.04,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    }
+  }
+}

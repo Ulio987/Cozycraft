@@ -1,0 +1,13 @@
+name = "Configured Defaults"
+filename = "configureddefaults-v26.1.1-mc26.1.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SISoSFPP/versions/RGA6Pnqb/configureddefaults-v26.1.1-mc26.1.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "5e9f72d1615d633d742c9423f48defd9b37ad65130380cf571ac4b0cab7acca48b78a847cdf17aac3118902c2142b8cd008f496466c011bc7aa12e4cf19b84c5"
+
+[update]
+[update.modrinth]
+mod-id = "SISoSFPP"
+version = "RGA6Pnqb"

@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "spawnPop": true,
+  "popTicks": 5.0,
+  "landingSquash": true,
+  "squashStrength": 0.3,
+  "squashTicks": 9.0,
+  "hopHeight": 0.06
+}

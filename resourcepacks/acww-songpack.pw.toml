@@ -1,0 +1,13 @@
+name = "Animal Crossing: Wild World Songpack"
+filename = "ACWW_songpack_1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ItR8Zt8C/versions/xadxUOzP/ACWW_songpack_1.1.zip"
+hash-format = "sha512"
+hash = "12412a801cca4c64aaea8c33e95e5d45efc9e1c72c24c6c731cb5ce099330615987f09d7d5e7c3469b261ffbc85ecdf9f4854eda7f5244e32d93c52947d41df0"
+
+[update]
+[update.modrinth]
+mod-id = "ItR8Zt8C"
+version = "xadxUOzP"

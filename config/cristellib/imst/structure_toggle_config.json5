@@ -1,0 +1,41 @@
+{
+	"common": {
+		"balloon": true,
+		"bandit_camp": false,
+		"beehouse": true,
+		"berry_house": false,
+		"cactus_farm": true,
+		"cocoa_farm": true,
+		"desert_well": true,
+		"igloo": false,
+		"lumberjack": {
+			"acacia_hut": true,
+			"birch_hut": true,
+			"dark_oak_hut": true,
+			"jungle_hut": true,
+			"mangrove_hut": true,
+			"oak_hut": true,
+			"spruce_hut": true
+		},
+		"mountain_camp": false,
+		"observatory": false,
+		"quarry": false,
+		"sunflower_farm": false,
+		"terralith": {
+			"yurt": false
+		},
+		"train_station": false,
+		"witch_hut": false
+	},
+	"rare": {
+		"airship": true,
+		"alpine_house": true,
+		"caravan": false,
+		"dark_tower": false,
+		"el_dorado": true,
+		"flowerdome": false,
+		"fossil_swamp": false,
+		"pyramid": true,
+		"viking_house": false
+	}
+}

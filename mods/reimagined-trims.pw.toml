@@ -1,0 +1,13 @@
+name = "Reimagined Trims"
+filename = "reimagined-trims-1.21.11-v1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Go9Vr0TE/versions/3Nb1JalW/reimagined-trims-1.21.11-v1.2.0.jar"
+hash-format = "sha512"
+hash = "5ca31d08c5534e243d3b1b9fa8a91a6f6029a3c15f5610482b481facc941f489a9f81e67d959a4c08b980d924742cdb94db08cb27d9bbaa9b0cc0d8b9866858c"
+
+[update]
+[update.modrinth]
+mod-id = "Go9Vr0TE"
+version = "3Nb1JalW"

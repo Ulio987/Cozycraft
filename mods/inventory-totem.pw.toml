@@ -1,0 +1,13 @@
+name = "Inventory Totem"
+filename = "inventorytotem-26.1.2-3.7.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/yQj7xqEM/versions/JEuwoHli/inventorytotem-26.1.2-3.7.jar"
+hash-format = "sha512"
+hash = "ba88858534c385103f94a8b0413c447525bc3da2f7727385e0477b200d4ecc8488154a68426e5c63777e91aeaa508317ed2080f3581403d998303a58d5196f75"
+
+[update]
+[update.modrinth]
+mod-id = "yQj7xqEM"
+version = "JEuwoHli"

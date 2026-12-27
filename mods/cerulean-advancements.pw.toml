@@ -1,0 +1,13 @@
+name = "Cerulean"
+filename = "cerulean-2.0.0+26.1.2-fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/dv57xmf9/versions/WDPTBJlF/cerulean-2.0.0%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "91962f848ffa39e41cbae4b0fd85715d7bdeca2d8d074e0dde82b0700a7dbe3d75b36d5e7bd0e0f650125cc626e938d1c55ce103da51f358c4c95751403f4220"
+
+[update]
+[update.modrinth]
+mod-id = "dv57xmf9"
+version = "WDPTBJlF"

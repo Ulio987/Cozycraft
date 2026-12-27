@@ -1,0 +1,13 @@
+name = "Abridged"
+filename = "abridged-2.0.2-fabric-26.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/tb5O1ssC/versions/2qlGOVXF/abridged-2.0.2-fabric-26.1.jar"
+hash-format = "sha512"
+hash = "469028f596975baf6d7a81d84751742b1876fdae13617860525c5328e18a538c571162b222dc18603d34a71b33da59ff3c19b52d769b5fde929cb037593e3916"
+
+[update]
+[update.modrinth]
+mod-id = "tb5O1ssC"
+version = "2qlGOVXF"

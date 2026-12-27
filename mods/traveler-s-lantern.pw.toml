@@ -1,0 +1,13 @@
+name = "Traveler's Lantern"
+filename = "travelers_lantern-0.4.13-26.1.2-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b94f39ef72c24e5a9b501490b6afba3d7870931"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10109271
+project-id = 1717907

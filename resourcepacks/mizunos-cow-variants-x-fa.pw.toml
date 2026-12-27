@@ -1,0 +1,13 @@
+name = "Mizuno's Cow Variants x FA"
+filename = "Mizuno-s-Cow-Variant-x-FA-3.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/O6UJQids/versions/K7waYez1/Mizuno%27s%20Cow%20Variant%20x%20FA%203.3.zip"
+hash-format = "sha512"
+hash = "344520eaf1a154e665d30802ba4bb0bc32bbcdf798b494d8007c905778f256f64d368d44119687f6603fd4b00ba9118ed572653cc081491bb8fc338912584790"
+
+[update]
+[update.modrinth]
+mod-id = "O6UJQids"
+version = "K7waYez1"

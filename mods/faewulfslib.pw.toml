@@ -1,0 +1,13 @@
+name = "Faewulf's Lib"
+filename = "faewulf_lib-fabric-26.1.2-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/q4N9H96q/versions/5vmdoods/faewulf_lib-fabric-26.1.2-1.4.0.jar"
+hash-format = "sha512"
+hash = "c921050c52c3812d257501b6c8bc9f9ed6733ca7e189e9b02e58ec78ec2d8f508d651c961bc2728cdd3de9487bcd78f344b44a8a584682137074225f0150bc62"
+
+[update]
+[update.modrinth]
+mod-id = "q4N9H96q"
+version = "5vmdoods"

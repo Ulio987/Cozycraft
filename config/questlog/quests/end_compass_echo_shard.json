@@ -1,0 +1,26 @@
+{
+  "title": "cozycraft.questlog.quest.end_compass_echo_shard.title",
+  "description": "cozycraft.questlog.quest.end_compass_echo_shard.desc",
+  "icon": {
+    "item": "minecraft:echo_shard"
+  },
+  "chapter": "end_compass",
+  "sort_order": 2,
+  "completed_sound": "minecraft:ui.toast.in",
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:echo_shard",
+      "required_amount": 4
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:end_compass_intro",
+      "required_amount": 1
+    }
+  ],
+  "rewards": [],
+  "translatable": true
+}

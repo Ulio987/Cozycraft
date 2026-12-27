@@ -1,0 +1,13 @@
+name = "Simple 3D Chain"
+filename = "simple-3d-chain.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZKeBoQDj/versions/qNFIKg9h/simple-3d-chain.zip"
+hash-format = "sha512"
+hash = "f0092006942e67ea8cda0e0bd39918ae043bf3873cb82448ac56cd4482d5a2694f9d5eba0e239376b69dad532566b9ca358900696d5445176b446c4ada8c0d52"
+
+[update]
+[update.modrinth]
+mod-id = "ZKeBoQDj"
+version = "qNFIKg9h"

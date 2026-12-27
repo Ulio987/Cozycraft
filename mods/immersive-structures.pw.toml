@@ -1,0 +1,13 @@
+name = "Immersive structures"
+filename = "[fabric]imst-26.1-2.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CVBAErky/versions/vu7d75Oc/%5Bfabric%5Dimst-26.1-2.3.0.jar"
+hash-format = "sha512"
+hash = "7c1f4fe56f7cdca377d6f95bbdee8656b62f8912208538209dec44294ea18a39b12702c6a0fd22eea85528f8d9e1258bfbb33b27ecc5a46d15d46f26623d87d3"
+
+[update]
+[update.modrinth]
+mod-id = "CVBAErky"
+version = "vu7d75Oc"

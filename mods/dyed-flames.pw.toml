@@ -1,0 +1,13 @@
+name = "Dyed Flames"
+filename = "dyedflames-v26.1.1-mc26.1.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/66H5fc9R/versions/UvwWE1Q2/dyedflames-v26.1.1-mc26.1.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "aec8be6785e38a128e349aa7ac45d4365fcd7474779f30bc014012d38bf4817186910fa80131f5ecb7aca1af75dc0101fb49481f2772fafab03429bac9889e87"
+
+[update]
+[update.modrinth]
+mod-id = "66H5fc9R"
+version = "UvwWE1Q2"

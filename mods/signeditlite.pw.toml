@@ -1,0 +1,13 @@
+name = "Sign Edit Lite"
+filename = "signeditlite-1.0.12+fabric+mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QvdBkyYv/versions/AHctM3JY/signeditlite-1.0.12%2Bfabric%2Bmc26.1.2.jar"
+hash-format = "sha512"
+hash = "637cd4f840b0081ffb693e9cfb3829ad610afac732af599e1e42fc678b4486b1a6531faa19852d844cf5ede9fc78483387dcf6f5f4bcaace5f0769908ebab07d"
+
+[update]
+[update.modrinth]
+mod-id = "QvdBkyYv"
+version = "AHctM3JY"

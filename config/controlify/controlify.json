@@ -1,0 +1,42 @@
+{
+  "schema_version": 8,
+  "global": {
+    "virtual_mouse_screens": [],
+    "mixed_input": true,
+    "out_of_focus_input": false,
+    "reach_around": "off",
+    "allow_server_rumble": true,
+    "extra_ui_sounds": true,
+    "notify_low_battery": true,
+    "ingame_button_guide_scale": 1.0,
+    "use_enhanced_steam_deck_driver": true,
+    "keyboard_movement": false,
+    "analogue_movement_whitelist": [],
+    "seen_servers": [],
+    "show_splitscreen_ad": true
+  },
+  "devices": {
+    "fbf092fe10c5d41e63256b0f125b4d80": {
+      "name": "Xbox Controller",
+      "last_seen": 1797082294819,
+      "controller_type": "controlify:xbox_one",
+      "gyro_calibration": {}
+    },
+    "1d72d84f85f346592a006332246d9b90": {
+      "name": "1d72d84f85f346592a006332246d9b90",
+      "gyro_calibration": {}
+    },
+    "805f19cbf40fea5ceec879fc99ce5aae": {
+      "name": "Xbox Controller",
+      "last_seen": 1798172232100,
+      "controller_type": "controlify:xbox_one",
+      "gyro_calibration": {}
+    },
+    "805f19cbf40fea5ceec879fc99ce5aae-1": {
+      "name": "Xbox Controller",
+      "last_seen": 1798170204223,
+      "controller_type": "controlify:xbox_one",
+      "gyro_calibration": {}
+    }
+  }
+}

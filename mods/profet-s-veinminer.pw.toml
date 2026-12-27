@@ -1,0 +1,13 @@
+name = "Profet's Veinminer"
+filename = "veinminer-2.3.13-26.1.2-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0495465ad8a191af8a6dee3cc72727fe5c04eea2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10068856
+project-id = 1709829

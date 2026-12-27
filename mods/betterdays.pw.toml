@@ -1,0 +1,13 @@
+name = "Better Days"
+filename = "betterdays-26.1.2-fabric-4.1.1.7-FABRIC.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tPLE214j/versions/P73zAmiF/betterdays-26.1.2-fabric-4.1.1.7-FABRIC.jar"
+hash-format = "sha512"
+hash = "def88b8d173ec09b3d6bdc300082303fb9a098224f73de5436bad6c7e9db9fcb38ea9030d467f77c0fe24d5d1dbdbb37345dc26ea28337d39ea533b8e5fd3f9e"
+
+[update]
+[update.modrinth]
+mod-id = "tPLE214j"
+version = "P73zAmiF"

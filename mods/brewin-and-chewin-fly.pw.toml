@@ -1,0 +1,13 @@
+name = "Brewin' And Chewin' Fly"
+filename = "BrewinAndChewin-Fly-4.5.4-fly+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WMnDGXW8/versions/uU0SuxrZ/BrewinAndChewin-Fly-4.5.4-fly%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "0a8bda5d373a3740da8037b7cf343775c034555c2edea1baedd008f9747eaed5ae7fcbf59efc9f1eb9557bc0c7878127863443ad43a7e6e3b45210d4fe2db8a5"
+
+[update]
+[update.modrinth]
+mod-id = "WMnDGXW8"
+version = "uU0SuxrZ"

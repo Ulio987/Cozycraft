@@ -1,0 +1,13 @@
+name = "Diegesis"
+filename = "diegesis-fabric-26.1.2-1.0.0-beta.30.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/gguyS3DY/diegesis-fabric-26.1.2-1.0.0-beta.30.jar"
+hash-format = "sha512"
+hash = "4352a64d140fc7dcc069d27c0f236af733829b2ae66b1107bbdcdf9ef57597851dfefaca5e252a736a75bd4d1df097fc428e9ba50b8d99012b4888d08b2ff241"
+
+[update]
+[update.modrinth]
+mod-id = "pyljrXOa"
+version = "gguyS3DY"

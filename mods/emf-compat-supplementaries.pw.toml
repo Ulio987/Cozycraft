@@ -1,0 +1,8 @@
+name = "EMF Compat: Supplementaries (26.1.2 Port)"
+filename = "emf-compat-supplementaries-fabric-26.1.2-1.1.2-port.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Ulio987/emf-compat-26.1.2-port/releases/download/v26.1.2-port.1/emf-compat-supplementaries-fabric-26.1.2-1.1.2-port.1.jar"
+hash-format = "sha512"
+hash = "6a9550cbb63e80613fe19995ba5974437a5d1e37ebb227ffb92cbbc85e3187e5e919bc0a9bd2148f9dd62363566e0d3c19f5e84d1e41fea39a02e4f9e4548bb4"

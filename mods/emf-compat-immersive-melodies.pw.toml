@@ -1,0 +1,8 @@
+name = "EMF Compat: Immersive Melodies (26.1.2 Port)"
+filename = "emf-compat-immersive-melodies-fabric-26.1.2-1.2.0-port.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Ulio987/emf-compat-26.1.2-port/releases/download/v26.1.2-port.1/emf-compat-immersive-melodies-fabric-26.1.2-1.2.0-port.1.jar"
+hash-format = "sha512"
+hash = "99985b85dc5da22a12d3c7d04c0ac5800c6d69478af81e7f11998bbc68108320629030b78b237d4e29629743a514e37fda2f422904c6f0cf355f6b42aa2398f8"

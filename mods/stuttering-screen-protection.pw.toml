@@ -1,0 +1,13 @@
+name = "Stuttering Screen Protection"
+filename = "stutterprotection-3.0.0-fabric-26.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/psYfP0fO/versions/MzfW2DUw/stutterprotection-3.0.0-fabric-26.1.1.jar"
+hash-format = "sha512"
+hash = "00d03873493919df75cc49a985e65f995e17f3afceacace86f3fe9d43d91fa5aa44a4de9b2bfc3075cc2edd5a22b1187d39af95c1d880df6b6daf873297d1d8c"
+
+[update]
+[update.modrinth]
+mod-id = "psYfP0fO"
+version = "MzfW2DUw"

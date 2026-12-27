@@ -1,0 +1,13 @@
+name = "Gravestones"
+filename = "gravestones-1.4.3+26.1+A.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Heh3BbSv/versions/1U85VrM8/gravestones-1.4.3%2B26.1%2BA.jar"
+hash-format = "sha512"
+hash = "7c5b3f14764b40ac6a27ec995c5c927eef4191edaed0c8130c62d91096bb5c47884480c1ad3ddb5687a6375c67c3a9545a6d23b36988eb400f71dfd571848de9"
+
+[update]
+[update.modrinth]
+mod-id = "Heh3BbSv"
+version = "1U85VrM8"

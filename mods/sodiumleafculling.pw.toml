@@ -1,0 +1,13 @@
+name = "Sodium Leaf Culling"
+filename = "sodium_leaf_culling-2.0.1+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/M25bkObt/versions/vAX47IrP/sodium_leaf_culling-2.0.1%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "502df1605d1e8328f8b444e0e581aaab7ac415f0291cd3643e54d7d89f37b35fe37f98ace7681b99807e3af5896931bad4c339d6925118920916bce6c3e02876"
+
+[update]
+[update.modrinth]
+mod-id = "M25bkObt"
+version = "vAX47IrP"

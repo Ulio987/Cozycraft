@@ -1,0 +1,13 @@
+name = "Fresh Supplemetaries"
+filename = "-Fresh Supplemetaries.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4sHHjAOt/versions/Pmnhli02/-Fresh%20Supplemetaries.zip"
+hash-format = "sha512"
+hash = "f3fe36ab80f4cd83bf5636fc9f2140df7f75b1ddb1c3b455a814bc37568a101bb2a4067d3236bc3a470f676e948700779a7a8d72db0c27945ddf2c3e4d482a6e"
+
+[update]
+[update.modrinth]
+mod-id = "4sHHjAOt"
+version = "Pmnhli02"

@@ -1,0 +1,13 @@
+name = "Smooth Hover"
+filename = "smooth-hover-fabric-1.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yQPKBg26/versions/XNhOL8BI/smooth-hover-fabric-1.4.jar"
+hash-format = "sha512"
+hash = "e6b424208fa2a686577457c21a7748d6f46b9dbf9ce37804653d43f522b9e1249bf72f99d47ef21c8b4621ec8d0125a62116451c8bb00bf0a6dfd816334edeae"
+
+[update]
+[update.modrinth]
+mod-id = "yQPKBg26"
+version = "XNhOL8BI"

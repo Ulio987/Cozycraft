@@ -1,0 +1,13 @@
+name = "Melody's Cute Girl Witches"
+filename = "Melodys Cute Witches 1.0.2_26.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gtdL2vkh/versions/BRLdiU2b/Melodys%20Cute%20Witches%201.0.2_26.1.zip"
+hash-format = "sha512"
+hash = "b17cb8c2487a87b59713cc93059f4b6ad54ed420ef79152cd204246d33ed1311f403bedf603ccb15e1371de621819b13fbbeb2ff1fec5f5b0fd6f12e5921a999"
+
+[update]
+[update.modrinth]
+mod-id = "gtdL2vkh"
+version = "BRLdiU2b"

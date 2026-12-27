@@ -1,0 +1,13 @@
+name = "Arrow, Trident & Pearl Trails"
+filename = "Arrow-Trident-Pearl-Trails26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bVQ2hBn4/versions/ce9IKtt2/Arrow-Trident-Pearl-Trails26.1.2.jar"
+hash-format = "sha512"
+hash = "2db33f8bbd03b7f269b510a83f120db8aad02341ea449c5a9acf16928b008d20da6b1380650ddc03e666bd5741f562278fbbfa50f9d2362c472291f2ad98d777"
+
+[update]
+[update.modrinth]
+mod-id = "bVQ2hBn4"
+version = "ce9IKtt2"

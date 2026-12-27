@@ -1,0 +1,13 @@
+name = "CrosshairBobbingMod"
+filename = "xbob-2.0.0+26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WVhTwkpD/versions/tpEBjNle/xbob-2.0.0%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "a73fa45f0cdcb34bba3f81dd2a995acb4a26529ff914ec4759251fd7f59b6f37501d8727c387850af0b5a6feeead648d65647e4f5fcfbcc9058048d210b67a92"
+
+[update]
+[update.modrinth]
+mod-id = "WVhTwkpD"
+version = "tpEBjNle"

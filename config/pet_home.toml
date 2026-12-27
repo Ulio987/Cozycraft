@@ -1,0 +1,27 @@
+# pet_home 配置文件（驯养革新）
+# 本文件由模组自动维护；也可用游戏内设置界面修改（ModMenu 的配置按钮）。
+# 布尔值 true/false。
+
+[general]
+# Enable wander, stay and follow orders.
+trinary_command_system = true
+# Allow pets bound to a bed to respawn the next morning.
+pet_bed_respawns = true
+# Ravagers avoid nearby rabbits.
+rabbits_scare_ravagers = false
+# Protect pets, friendly teams and passive babies from friendly fire. Sneak to bypass.
+disable_friendly_fire = true
+# Log pet bed respawn diagnostics.
+debug_mode = false
+
+[tameable]
+# Tame axolotls with tropical fish.
+tameable_axolotls = true
+# Enable pet orders and beds for tamed horses and their relatives.
+tameable_horse = true
+# Foxes that trust a player can use pet orders and beds.
+tameable_fox = true
+# Tame rabbits with hay blocks.
+tameable_rabbit = true
+# Tame frogs with items in the tame_frogs_with tag.
+tameable_frog = true

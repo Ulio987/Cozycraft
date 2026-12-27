@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "regenerationEnabled": true,
+  "regenDelayMs": 5000,
+  "regenIntervalMs": 1000,
+  "excludedBlocks": [
+    "littletiles:tiles",
+    "littletiles:tiles_rendered",
+    "littletiles:tiles_ticking_rendered"
+  ],
+  "excludedItems": []
+}

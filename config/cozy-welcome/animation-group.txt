@@ -1,0 +1,7 @@
+# 资源包 ID，每行一项。开关以 pack-order.txt 的相对顺序为准。
+file/FreshAnimations_v1.11.2_26.1.zip
+file/FA+Player-v1.1.zip
+file/FA+Player_Expressions-v1.2.zip
+file/Mizuno-x-Fresh-Animations-5.3-26.1.zip
+file/Mizuno-Animal-Guards-1.0.0-26.1.2.zip
+file/-Fresh Supplemetaries.zip

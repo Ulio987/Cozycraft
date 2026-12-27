@@ -1,0 +1,13 @@
+name = "Effectual"
+filename = "effectual-fabric-1.4.2-26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OoF97Pto/versions/H9JJ8OM9/effectual-fabric-1.4.2-26.1.2.jar"
+hash-format = "sha512"
+hash = "34954983935cd04288f01e39963d42567979b75be078bfee7ab4d9cd3f811dc4beae433ac97bb75b31453bc6ab644b522201fd8c92435094d9db453f496dd54c"
+
+[update]
+[update.modrinth]
+mod-id = "OoF97Pto"
+version = "H9JJ8OM9"

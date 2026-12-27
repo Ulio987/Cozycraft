@@ -1,0 +1,13 @@
+name = "Immersive Horse Riding"
+filename = "immersive_horse_riding-26.1.2-Fabric-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MmgRSJ2v/versions/tv86rmbW/immersive_horse_riding-26.1.2-Fabric-2.0.0.jar"
+hash-format = "sha512"
+hash = "92408b5cdec3e8a18886770e2ab017a606fd98601ead2d22e926af4e95d6717fdfa366844717237f51d5969e1c4f417dbe9fcfae4beeddfc081b9ff4ae3ee7b3"
+
+[update]
+[update.modrinth]
+mod-id = "MmgRSJ2v"
+version = "tv86rmbW"

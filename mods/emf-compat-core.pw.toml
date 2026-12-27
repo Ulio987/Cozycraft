@@ -1,0 +1,13 @@
+name = "EMF Compat: Core"
+filename = "emf_compat_core_fabric_26.1.2_2.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hbGct5uU/versions/u1ljir9u/emf_compat_core_fabric_26.1.2_2.4.0.jar"
+hash-format = "sha512"
+hash = "62786a5c8219da6fa6b2c666e2017c21e3ea3397ab776555d20e21089af1d9449c8f8ce73d4b5fbb1c2fc4a252d00bedab0847019255fbf56f3b416c712c100c"
+
+[update]
+[update.modrinth]
+mod-id = "hbGct5uU"
+version = "u1ljir9u"

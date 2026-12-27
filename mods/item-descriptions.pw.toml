@@ -1,0 +1,13 @@
+name = "Item Descriptions"
+filename = "item_descriptions-2.8.6+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UaizcMKP/versions/53zmBsxd/item_descriptions-2.8.6%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "34af6b24c233c3f4e47fe950217e1ef291fac55aa62ea6cb01d9f573c9b074df04bd617c5ebe5dad302e3ea61c9dbbf92c817d551aa3bfda9060cb1531ae5c7d"
+
+[update]
+[update.modrinth]
+mod-id = "UaizcMKP"
+version = "53zmBsxd"

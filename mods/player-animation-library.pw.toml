@@ -1,0 +1,13 @@
+name = "Player Animation Library"
+filename = "PlayerAnimationLibMerged-1.2.10+mc.26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ha1mEyJS/versions/edC6tpuF/PlayerAnimationLibMerged-1.2.10%2Bmc.26.1.jar"
+hash-format = "sha512"
+hash = "4d084cae7b30eb9b3975be211510cad5359b44be8339b549fde83f768b89347bd37d7d7a6f3ce2b1bc25f0d996070b3b10e633bb23d17885a7015299102c4197"
+
+[update]
+[update.modrinth]
+mod-id = "ha1mEyJS"
+version = "edC6tpuF"

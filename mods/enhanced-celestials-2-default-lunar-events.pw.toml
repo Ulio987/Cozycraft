@@ -1,0 +1,13 @@
+name = "Enhanced Celestials 2: Default Lunar Events"
+filename = "Enhanced-Celestials-2-Default-Lunar-Events-Fabric-26.1.2-3.0.0.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/19P0GlZk/versions/5nAGsOgQ/Enhanced-Celestials-2-Default-Lunar-Events-Fabric-26.1.2-3.0.0.7.jar"
+hash-format = "sha512"
+hash = "14b4f7d46909bc62d513d090c1a841cf92698447db488e149f86a057550f8a161d39df340624449345107eb6eae5cb37cdc5b5ac719c9a05f1fff87c3b826ae8"
+
+[update]
+[update.modrinth]
+mod-id = "19P0GlZk"
+version = "5nAGsOgQ"

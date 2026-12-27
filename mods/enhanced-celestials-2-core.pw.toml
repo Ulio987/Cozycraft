@@ -1,0 +1,13 @@
+name = "Enhanced Celestials 2: Core"
+filename = "Enhanced-Celestials-2-Core-Fabric-26.1.2-3.0.3.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ugCWUHV9/versions/7OFmzNgU/Enhanced-Celestials-2-Core-Fabric-26.1.2-3.0.3.4.jar"
+hash-format = "sha512"
+hash = "4270da10b2703d8a3028269d04e93ae889987729376279449d6f4a8ba42b97875e548ee9deefeb04a691e66b6b08fd8bdd10a0217a452e85786291b7a4b87791"
+
+[update]
+[update.modrinth]
+mod-id = "ugCWUHV9"
+version = "7OFmzNgU"

@@ -1,0 +1,13 @@
+name = "Fresh Waystones Texture"
+filename = "waystones_26.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BcyGAwlg/versions/fne858JW/waystones_26.2.zip"
+hash-format = "sha512"
+hash = "ced5febb9c1ac7b46082ff33620fa67c2ea9f2fed43965b5402fa47fd7c538f2c53b58ac9d66465653c0820797d9282f1d81c045e1eb3e2f2baca5108076f9cb"
+
+[update]
+[update.modrinth]
+mod-id = "BcyGAwlg"
+version = "fne858JW"

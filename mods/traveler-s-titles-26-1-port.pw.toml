@@ -1,0 +1,13 @@
+name = "Traveler's Titles (26.1 Port)"
+filename = "TravelersTitles-26.1-Fabric-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "dcaec188ddc70c932425495e8fd0f7f05ad63b6c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7924601
+project-id = 1513373

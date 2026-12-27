@@ -1,0 +1,13 @@
+name = "Happy Ghasts Boost"
+filename = "happy_ghasts_boost-merged-26.1.2-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IavCsUgJ/versions/m5tVZ1zY/happy_ghasts_boost-merged-26.1.2-1.2.0.jar"
+hash-format = "sha512"
+hash = "e54a94859708a64b4999bbd465d848484aa8c1442512ebf4e62bb6987b718ff03d8e6840f9c4e4fe5de2cafc60eac1b0d17b841e65e9532dac5171c322ab511e"
+
+[update]
+[update.modrinth]
+mod-id = "IavCsUgJ"
+version = "m5tVZ1zY"

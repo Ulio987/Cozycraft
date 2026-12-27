@@ -1,0 +1,39 @@
+name: Build Cozycraft Modpack
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+jobs:
+  packwiz-validate-and-export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Refresh and validate Packwiz index
+        run: |
+          export PATH="$HOME/go/bin:$PATH"
+          packwiz refresh --build
+
+      - name: Export Modrinth modpack (.mrpack)
+        run: |
+          export PATH="$HOME/go/bin:$PATH"
+          packwiz modrinth export -o "Cozycraft-26.1.2.mrpack"
+
+      - name: Upload .mrpack artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cozycraft-26.1.2-mrpack
+          path: Cozycraft-26.1.2.mrpack
+          retention-days: 30

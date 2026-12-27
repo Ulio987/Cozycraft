@@ -1,0 +1,10 @@
+{
+  // DO NOT CHANGE
+  schemaVersion: 0,
+  // Toggles advanced configuration files, allowing customization of most of the mod's functionality.
+  enabledExtendedConfigs: false,
+  // Enables or disables the screen shake module.
+  enabledShakesModule: true,
+  // Enables or disables the entities/particles trails module.
+  enabledTrailsModule: true
+}

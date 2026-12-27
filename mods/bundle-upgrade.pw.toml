@@ -1,0 +1,13 @@
+name = "Bundle Upgrade"
+filename = "bundleupgrade-v26.1.7-mc26.1.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4GmQWkZz/versions/ZohxJw4A/bundleupgrade-v26.1.7-mc26.1.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "ad0fe3dc5ca73be6effd9ca4c51c134c111bf913ba0987d300177f6e0b8d61b5fcce6d35c114e8f2c16793dbd7b3acb476fadff7f85d13caebb3b032c5a8c989"
+
+[update]
+[update.modrinth]
+mod-id = "4GmQWkZz"
+version = "ZohxJw4A"

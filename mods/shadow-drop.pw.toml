@@ -1,0 +1,13 @@
+name = "Shadow Drop"
+filename = "shadowdrop-3.0.4+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/COZRUliI/versions/rNXFCoym/shadowdrop-3.0.4%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "bb55ab3feaed5999a12957b631758847cfb1dd30fe34203cea0755003c0d6dc2771ee24865e5def212c783ff83e6e1381a185dd8569dc0c769539ca2d4138824"
+
+[update]
+[update.modrinth]
+mod-id = "COZRUliI"
+version = "rNXFCoym"

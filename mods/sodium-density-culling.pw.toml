@@ -1,0 +1,13 @@
+name = "Sodium Density Culling"
+filename = "sodium_density_culling-1.0.0+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vcGyuif2/versions/NUI8NHcX/sodium_density_culling-1.0.0%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "f1031c597eb6afe3470491f7f73374586a291b06b83bb1c9639b4d29cbce71b3cceb6bdd4da7bf1fa8e433054a33dc2ae40e35ed97d4536e798866aa5ec6c7e7"
+
+[update]
+[update.modrinth]
+mod-id = "vcGyuif2"
+version = "NUI8NHcX"

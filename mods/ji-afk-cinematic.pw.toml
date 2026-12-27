@@ -1,0 +1,13 @@
+name = "Ji AFK Cinematic"
+filename = "ji-afk-cinematic-fabric-26.1-26.2-2.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NYveE6yC/versions/Qgow6ZOf/ji-afk-cinematic-fabric-26.1-26.2-2.4.0.jar"
+hash-format = "sha512"
+hash = "b95937514b9826ef07022329b38827347c2da5bd8d3daa1bf47f5b3bb8f1ae516b9b60a66320c5b5b4a739d8c5c2988aba7dabba36e8b2f177cb83b99e5c6754"
+
+[update]
+[update.modrinth]
+mod-id = "NYveE6yC"
+version = "Qgow6ZOf"

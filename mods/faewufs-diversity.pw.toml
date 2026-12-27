@@ -1,0 +1,13 @@
+name = "Diversity"
+filename = "diversity-fabric-26.1.2-2.5.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/31qnTHav/versions/sGkSjoTw/diversity-fabric-26.1.2-2.5.6.jar"
+hash-format = "sha512"
+hash = "339edc7d49d3ba447e233fe33f513364507c4d4dbba3728cee0bb488b847a9508f28885a50e695008f2d7709ffec3585391babbf5351e675e026b2005e2e3272"
+
+[update]
+[update.modrinth]
+mod-id = "31qnTHav"
+version = "sGkSjoTw"

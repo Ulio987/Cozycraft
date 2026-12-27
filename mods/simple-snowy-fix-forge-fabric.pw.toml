@@ -1,0 +1,13 @@
+name = "Simple Snowy Fix (Forge / Fabric)"
+filename = "simple_snowy_fix-fabric-26.1-26.2-2.2.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/3WP3HZRG/versions/YYrXk3pT/simple_snowy_fix-fabric-26.1-26.2-2.2.2.jar"
+hash-format = "sha512"
+hash = "4533a68dfa96196f579b3e3d8c0d2d0f72034632ce6affdc26d7bfcacb4274c0f822645176f427d1f45816fb1cd901fbd036c19262b7e0792d2bcb03a4e7d0df"
+
+[update]
+[update.modrinth]
+mod-id = "3WP3HZRG"
+version = "YYrXk3pT"

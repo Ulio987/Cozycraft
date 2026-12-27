@@ -1,0 +1,13 @@
+name = "Scroll Walk"
+filename = "scrollwalk-1.2+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kYsKe2qV/versions/TuYq3k9U/scrollwalk-1.2%2B26.1.jar"
+hash-format = "sha512"
+hash = "7d5c7a8cfa9ba4c6b238ddd92917104c58b7e2b17778d22a63737b3e816fcf4dbade5e5bd4dce3a8dfb788a062731eabbfb8463294d97fa0641b0e13a8d05195"
+
+[update]
+[update.modrinth]
+mod-id = "kYsKe2qV"
+version = "TuYq3k9U"

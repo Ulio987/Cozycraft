@@ -1,0 +1,13 @@
+name = "Distinct Guard Villager Sounds"
+filename = "GuardSounds.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/j4SwlcEr/versions/QCu9IIO5/GuardSounds.zip"
+hash-format = "sha512"
+hash = "44af2722a17df9f7ed5d77f01fec2f4b31c2401dd6d43453a3c8276c09f533fd11438509cde2db9ebdab523ad90fa8a71a93488f171a51195de2cd9aa5317fef"
+
+[update]
+[update.modrinth]
+mod-id = "j4SwlcEr"
+version = "QCu9IIO5"

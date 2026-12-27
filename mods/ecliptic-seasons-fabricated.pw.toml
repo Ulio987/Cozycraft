@@ -1,0 +1,13 @@
+name = "Ecliptic Seasons: Fabricated"
+filename = "EclipticSeasons-Fabricated-26.1.2-fabric-0.15.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WXA03JUt/versions/SBFIElL1/EclipticSeasons-Fabricated-26.1.2-fabric-0.15.6.1.jar"
+hash-format = "sha512"
+hash = "5e7d18dce0c39342de8eff75bbabf8f60973db826dd30f71279d2b36f053ea807ec5e3c034241830001e9c5ea869ace16439e4721f4dfd9c365f26c3f1f76e97"
+
+[update]
+[update.modrinth]
+mod-id = "WXA03JUt"
+version = "SBFIElL1"

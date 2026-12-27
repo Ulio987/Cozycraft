@@ -1,0 +1,13 @@
+name = "swirling smoke"
+filename = "swirling_smoke-fabric-26.1-26.1.2-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sty93Scj/versions/Sbx6I8K1/swirling_smoke-fabric-26.1-26.1.2-1.0.0.jar"
+hash-format = "sha512"
+hash = "df84f3ea93c70528c1cd62fc978d20d3a41fb3769bb34361bb886612934a7d0c6049d02e45e94fc9846e1964a0b96c2a31f00b56289d3b6c2fccb459d81b8f9a"
+
+[update]
+[update.modrinth]
+mod-id = "sty93Scj"
+version = "Sbx6I8K1"

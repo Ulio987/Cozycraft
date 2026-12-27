@@ -1,0 +1,28 @@
+{
+  "title": "cozycraft.questlog.quest.end_compass_compass.title",
+  "description": "cozycraft.questlog.quest.end_compass_compass.desc",
+  "icon": {
+    "item": "minecraft:recovery_compass"
+  },
+  "chapter": "end_compass",
+  "sort_order": 1,
+  "completed_sound": "minecraft:entity.player.levelup",
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "name": "cozycraft.questlog.quest.end_compass_compass.obj.0",
+      "item": "minecraft:recovery_compass",
+      "required_amount": 1,
+      "translatable": true
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:end_compass_intro",
+      "required_amount": 1
+    }
+  ],
+  "rewards": [],
+  "translatable": true
+}

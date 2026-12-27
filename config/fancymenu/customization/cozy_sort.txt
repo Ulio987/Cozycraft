@@ -1,0 +1,351 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = cozycraft.sort
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797950000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:cb76aff9-0b95-4708-810c-c904e2b697c8-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"local","values":{"key":"cozycraft.fm.sort.title"}}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 1.25
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFDB9CFF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = 7640c689-4ff6-43af-a976-1a45f7d15612-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = -103
+  width = 302
+  height = 23
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = a7cc222b-1da1-4c16-b313-b4e04749e7bf-1797950000000
+  [loading_requirement_container_meta:a7cc222b-1da1-4c16-b313-b4e04749e7bf-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"local","values":{"key":"cozycraft.fm.sort.desc1"}}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 1
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFF4DBFF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = 5bb69960-6ff4-447e-9347-0aeb18eb5f23-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = -76
+  width = 303
+  height = 25
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = a45b8367-f1bb-4cf8-ba63-d4654025688d-1797950000000
+  [loading_requirement_container_meta:a45b8367-f1bb-4cf8-ba63-d4654025688d-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"local","values":{"key":"cozycraft.fm.sort.list_heading"}}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 1
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFDB9CFF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = 475a4486-bb2f-4724-a72a-8e1049841df0-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = -48
+  width = 300
+  height = 17
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = 66301269-ef20-47b9-a1f7-795a333bb717-1797950000000
+  [loading_requirement_container_meta:66301269-ef20-47b9-a1f7-795a333bb717-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"cozy_summary"}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 1
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFF4DBFF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = e696b62d-1ddb-49ac-8ae4-d3952190749b-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = -30
+  width = 302
+  height = 18
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = 41ea7c12-a247-4a30-8f66-2a16e7a1bba5-1797950000000
+  [loading_requirement_container_meta:41ea7c12-a247-4a30-8f66-2a16e7a1bba5-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"cozy_changes"}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 1
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFF4DBFF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = 1cbd269f-1560-42b9-93e0-3fae932a30fd-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = -13
+  width = 302
+  height = 18
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = 3ea27ac8-1a2b-445a-871b-cce0bb63f33d-1797950000000
+  [loading_requirement_container_meta:3ea27ac8-1a2b-445a-871b-cce0bb63f33d-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"local","values":{"key":"cozycraft.fm.sort.desc2"}}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 1
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFD192FF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = 67431893-2c04-4740-b891-fff853d5210b-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = 12
+  width = 302
+  height = 18
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = 54f95f57-bdf3-48b1-b6a7-76a287dd9c25-1797950000000
+  [loading_requirement_container_meta:54f95f57-bdf3-48b1-b6a7-76a287dd9c25-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"local","values":{"key":"cozycraft.fm.sort.desc3"}}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 1
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFF4DBFF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = df39d4bc-0da4-477e-b173-0c20b1baa78d-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = 29
+  width = 303
+  height = 20
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = 0cde7f6d-4377-4420-a3c0-36401ca33270-1797950000000
+  [loading_requirement_container_meta:0cde7f6d-4377-4420-a3c0-36401ca33270-1797950000000] = [groups:][instances:]
+}
+
+element {
+  scroll_bar_visibility = never
+  user_scrolling = false
+  process_mouse_scrolls = false
+  background_behind_scroll_bars = false
+  source = {"placeholder":"cozy_status"}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  parse_markdown = false
+  scale = 0.94
+  text_border = 0
+  line_spacing = 2
+  base_color = #FFF4DBFF
+  shadow = true
+  element_type = text_v2
+  instance_identifier = 5ca5c716-9dc7-44ca-b6d2-d3e3240f611c-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = 57
+  width = 304
+  height = 26
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = 0f8a9a67-7867-4cc6-a6a8-a0cba4f94eb1-1797950000000
+  [loading_requirement_container_meta:0f8a9a67-7867-4cc6-a6a8-a0cba4f94eb1-1797950000000] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = 61ead469-25a8-42ed-837e-3083c469826c-1797950000000
+  [executable_action_instance:c6a64c8c-2df6-4f54-864f-21c22e905969-1797950000000][action_type:cozy_welcome] = cancel
+  [executable_block:61ead469-25a8-42ed-837e-3083c469826c-1797950000000][type:generic] = [executables:c6a64c8c-2df6-4f54-864f-21c22e905969-1797950000000;]
+  widget_active_state_requirement_container_identifier = 68a3ca74-2cba-4a6b-9abe-ccb7b52f03af-1797950000000
+  [loading_requirement_container_meta:68a3ca74-2cba-4a6b-9abe-ccb7b52f03af-1797950000000] = [groups:][instances:]
+  description = 
+  transparent_background = false
+  label = {"placeholder":"cozy_cancel"}
+  navigatable = true
+  label_scale = 1.0
+  label_alignment = centered
+  label_shadow = true
+  label_base_color = #FFFFFFFF
+  element_type = custom_button
+  instance_identifier = 27c5a697-69c9-4186-a31b-593ae82e486f-1797950000000
+  anchor_point = mid-centered
+  x = -151
+  y = 89
+  width = 105
+  height = 20
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = c274cb55-ab94-4f38-b139-cfaa1aba22ec-1797950000000
+  [loading_requirement_container_meta:c274cb55-ab94-4f38-b139-cfaa1aba22ec-1797950000000] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = 1b16f8f1-9104-4b4a-9370-c46ec6683a19-1797950000000
+  [executable_action_instance:d542b183-6385-4f14-85c2-d14f3d74098b-1797950000000][action_type:cozy_welcome] = apply
+  [executable_block:1b16f8f1-9104-4b4a-9370-c46ec6683a19-1797950000000][type:generic] = [executables:d542b183-6385-4f14-85c2-d14f3d74098b-1797950000000;]
+  widget_active_state_requirement_container_identifier = fa5dcea6-5ffd-4301-8fba-ac971d46275e-1797950000000
+  [loading_requirement_container_meta:fa5dcea6-5ffd-4301-8fba-ac971d46275e-1797950000000] = [groups:][instances:]
+  description = 
+  transparent_background = false
+  label = {"placeholder":"local","values":{"key":"cozycraft.fm.sort.btn_apply"}}
+  navigatable = true
+  label_scale = 1.0
+  label_alignment = centered
+  label_shadow = true
+  label_base_color = #FFFFFFFF
+  element_type = custom_button
+  instance_identifier = 68790bbb-b660-4176-9729-edd1915acd91-1797950000000
+  anchor_point = mid-centered
+  x = 17
+  y = 89
+  width = 134
+  height = 20
+  auto_sizing = false
+  stay_on_screen = true
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  element_loading_requirement_container_identifier = d7d9a84e-552e-48df-bf5b-6e934e90ba5a-1797950000000
+  [loading_requirement_container_meta:d7d9a84e-552e-48df-bf5b-6e934e90ba5a-1797950000000] = [groups:][instances:]
+}
+

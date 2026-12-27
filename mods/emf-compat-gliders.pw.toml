@@ -1,0 +1,13 @@
+name = "EMF Compat: Gliders"
+filename = "emf_compat_gliders_fabric_26.1.2_2.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PsGWhwc8/versions/IcsRlzye/emf_compat_gliders_fabric_26.1.2_2.0.1.jar"
+hash-format = "sha512"
+hash = "293823357e554056ee5fdab64b77a015a04cce6c6f732b55e6b3694d97f956f3e963f5a2042f38dadeb52d00eeab7e402a8fe829e4807290b6ad935a01f35820"
+
+[update]
+[update.modrinth]
+mod-id = "PsGWhwc8"
+version = "IcsRlzye"

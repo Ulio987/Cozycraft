@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "forceIme": true,
+  "screenProbes": true,
+  "debug": false,
+  "disabledTargets": []
+}

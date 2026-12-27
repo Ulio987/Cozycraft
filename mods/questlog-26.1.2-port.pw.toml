@@ -1,0 +1,8 @@
+name = "Questlog (26.1.2 Port)"
+filename = "questlog-fabric-3.6.0+26.1.2.cozycraft.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Ulio987/questlog-26.1.2-port/releases/download/v3.6.0%2B26.1.2.cozycraft.6/questlog-fabric-3.6.0%2B26.1.2.cozycraft.6.jar"
+hash-format = "sha512"
+hash = "44a70d988020d5fdef289a2edae302b793755a51d6636661a7ff7a6f60e4128643e55de82d4c31ac66e86d1e9c135fa97d7bbc7b30f6f4549714d8e06cb9044b"

@@ -1,0 +1,13 @@
+name = "Auto HUD"
+filename = "autohud-9.3+26.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/temczoTQ/versions/F5PHMpBN/autohud-9.3%2B26.1-fabric.jar"
+hash-format = "sha512"
+hash = "37b18fb202e71648d4960b634cdb412b4a495a18bd3f86f7955694d18e0924df478fbb11524c899981f4570cc33f428a0d7d7df147ef4e14629fa78f1f999499"
+
+[update]
+[update.modrinth]
+mod-id = "temczoTQ"
+version = "F5PHMpBN"

@@ -1,0 +1,13 @@
+name = "RP Renames"
+filename = "RPRenames-26.1.2-0.12.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hvqcuDMT/versions/NG6XFFee/RPRenames-26.1.2-0.12.0.jar"
+hash-format = "sha512"
+hash = "1c87320ffdc087c5738db467dbe7207f8369033e04b5b42983ddf795bd8479eb586d23f1cf6a0b5524357a78c883978ae4733e72abb8e4086a9ac64dda95679d"
+
+[update]
+[update.modrinth]
+mod-id = "hvqcuDMT"
+version = "NG6XFFee"

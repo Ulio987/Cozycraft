@@ -1,0 +1,13 @@
+name = "Simple Boss Bars"
+filename = "Simple Boss Bars.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/p9UsREV6/versions/Kuje4mdY/Simple%20Boss%20Bars.zip"
+hash-format = "sha512"
+hash = "0bfa9effa462bc22ea2d0906dd3e07524bb4278480988dc57bb9dcf0d45d9449e39311f975f943a903d411bf88235cda2ef714735b3544bcaf6660481af59be7"
+
+[update]
+[update.modrinth]
+mod-id = "p9UsREV6"
+version = "Kuje4mdY"

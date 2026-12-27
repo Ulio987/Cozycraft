@@ -1,0 +1,13 @@
+name = "Camera Overhaul"
+filename = "CameraOverhaul-v2.1.2-fabric+mc[26.1-26.1.2].jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/m0oRwcZx/versions/RVjlBM9t/CameraOverhaul-v2.1.2-fabric%2Bmc%5B26.1-26.1.2%5D.jar"
+hash-format = "sha512"
+hash = "3d74a800609f409ef7e1e52369a027a40cd9c811e359443ead6fe6c6caaef345159ba082b9f92e96cda9617dc96154407853b17f9f616b13f0a9d3d582888542"
+
+[update]
+[update.modrinth]
+mod-id = "m0oRwcZx"
+version = "RVjlBM9t"

@@ -1,0 +1,20 @@
+{
+  "name": "低",
+  "order": -2,
+  "default_for": "low",
+  "options": {
+    "sodium:general.render_distance": 7,
+    "sodium:quality.clouds": "FAST",
+    "sodium:quality.particles": "DECREASED",
+    "sodium:quality.ao": true,
+    "sodium:quality.biome_blend": 1,
+    "sodium:quality.entity_distance": 75,
+    "sodium:quality.entity_shadows": false,
+    "iris:shadow_distance": 6,
+    "voxy:render_distance": 64,
+    "obe:block_entity_render_distance": 32
+  },
+  "shaders": {
+    "enabled": false
+  }
+}

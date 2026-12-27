@@ -1,0 +1,13 @@
+name = "Countered's Smooth F5"
+filename = "Smooth F5 v1.3.1-26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eSO2d8oJ/versions/7X14WcmI/Smooth%20F5%20v1.3.1-26.1.2.jar"
+hash-format = "sha512"
+hash = "a9213469ea566a00b5d2b565846af96f2c0999311854c6765f72d013c3942b5e3b7b7000f7169c3d5ea6e0f550390b8dbd2a6d279f02bf965c67d06aa9c75739"
+
+[update]
+[update.modrinth]
+mod-id = "eSO2d8oJ"
+version = "7X14WcmI"

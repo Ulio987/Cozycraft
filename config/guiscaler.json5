@@ -1,0 +1,9 @@
+{
+	"enableAutoScale": true,
+	"mode": "CUSTOM",
+	"customRules": [
+		"2560:5",
+		"1920:3",
+		"1280:2"
+	]
+}

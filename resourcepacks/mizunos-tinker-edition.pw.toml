@@ -1,0 +1,13 @@
+name = "Mizuno's | Tinker Edition"
+filename = "Tinker_1.21.11-1.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/O2Uw36Xt/versions/mtpB2Ic8/Tinker_1.21.11-1.0.zip"
+hash-format = "sha512"
+hash = "4fbc01770fb90f9e866326c9ca4805624186248b4ecca6a608c176267f0366d6977ca599a7d20451677056baa6f5be680598c80d7bc498f50d1544213764cdbe"
+
+[update]
+[update.modrinth]
+mod-id = "O2Uw36Xt"
+version = "mtpB2Ic8"

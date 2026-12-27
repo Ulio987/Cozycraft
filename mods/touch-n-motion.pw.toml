@@ -1,0 +1,13 @@
+name = "Touch'n Motion"
+filename = "touch_n_motion_fabric_26.1.2_1.0.5.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "50a0dca96aa46732aeba0049f3dbf0e7233efce4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9524864
+project-id = 1734204

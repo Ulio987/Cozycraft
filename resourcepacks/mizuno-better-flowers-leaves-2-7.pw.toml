@@ -1,0 +1,13 @@
+name = "Mizuno Better Leaves (Flowers)"
+filename = "Mizuno Better Flowers Leaves 2.7.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aLVbJPY1/versions/jBWUxlxl/Mizuno%20Better%20Flowers%20Leaves%202.7.zip"
+hash-format = "sha512"
+hash = "865f65d9e89d409486573b7d8c14cbb3c7efaceee419a2b8e32dfdd3799cfa2b10b3e7f41aa1f514a9f458e476e175b27ecf6e9c48e39cd706e3b6f567359d28"
+
+[update]
+[update.modrinth]
+mod-id = "aLVbJPY1"
+version = "jBWUxlxl"

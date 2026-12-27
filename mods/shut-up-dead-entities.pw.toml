@@ -1,0 +1,13 @@
+name = "Shut Up Dead Entities"
+filename = "shutupdeadentities-mc26.1+1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/9FJiZMp8/versions/g7whBV1W/shutupdeadentities-mc26.1%2B1.2.jar"
+hash-format = "sha512"
+hash = "038ad6b05fb9bde2010e97b39e6ed4ad1ce03b69002a610be8328fa0eb739de368d6a028a4d290b9016b58283aed8feaf01a4842e44587ee6c5f593cf7403fc5"
+
+[update]
+[update.modrinth]
+mod-id = "9FJiZMp8"
+version = "g7whBV1W"

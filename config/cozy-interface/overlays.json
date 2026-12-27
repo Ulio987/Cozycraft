@@ -1,0 +1,30 @@
+{
+  "compass": {
+    "inset": 0,
+    "scale": 100
+  },
+  "clock": {
+    "inset": 0,
+    "scale": 110
+  },
+  "biome": {
+    "inset": 0,
+    "scale": 100
+  },
+  "moon": {
+    "inset": 0,
+    "scale": 100
+  },
+  "temperature": {
+    "inset": 3,
+    "scale": 100
+  },
+  "speed": {
+    "inset": 0,
+    "scale": 100
+  },
+  "wind": {
+    "inset": 0,
+    "scale": 100
+  }
+}

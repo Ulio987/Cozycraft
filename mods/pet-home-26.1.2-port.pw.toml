@@ -1,0 +1,8 @@
+name = "Pet Home (Cozycraft 26.1.2 Port)"
+filename = "pet_home-1.2.0-beta.2-fabric-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Ulio987/pet-home-26.1.2-port/releases/download/v1.2.0-beta.2-fabric-26.1.2/pet_home-1.2.0-beta.2-fabric-26.1.2.jar"
+hash-format = "sha512"
+hash = "cff8a0c4fdc36e40515868fcbbe964c9cc92e1f51df567bbf79ea425d8d1ad0547217f7ea1279159c8cf75268be1e0d354e58db7fb7bf6ceadeee06059a6d872"

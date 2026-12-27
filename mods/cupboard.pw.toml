@@ -1,0 +1,13 @@
+name = "Cupboard"
+filename = "cupboard-fabric-26.1-4.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0705eeb816c12761947b3cb7f5909f577186bbf8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10241719
+project-id = 326652

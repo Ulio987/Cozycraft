@@ -1,0 +1,13 @@
+name = "Village Healthcare"
+filename = "VillageHealthcare-2.0.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/j23NprwL/versions/5QZb6mJv/VillageHealthcare-2.0.0.jar"
+hash-format = "sha512"
+hash = "76d000042b0482db4e05df9bdef0c12eef472803f591b1bb3afa6ee86699d7edfae0bb849bc5d5f3688aaaab1ef698821882baee7a178528a33443d5bf5c74d5"
+
+[update]
+[update.modrinth]
+mod-id = "j23NprwL"
+version = "5QZb6mJv"

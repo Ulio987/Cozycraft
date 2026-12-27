@@ -1,0 +1,13 @@
+name = "Bigger Better End Cities"
+filename = "bigger_end_cities-26.1-26.3-1.1.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/A1ySbDYD/versions/8bEN9Ap5/bigger_end_cities-26.1-26.3-1.1.3.jar"
+hash-format = "sha512"
+hash = "8b90fd897d2e7e7dae889509959ff9aba4e1cb27c3acfd05fb42d9dbead21109b2030a2db8c659d436f8cf9dad1e39aea16780d36b36839171768652030894cb"
+
+[update]
+[update.modrinth]
+mod-id = "A1ySbDYD"
+version = "8bEN9Ap5"

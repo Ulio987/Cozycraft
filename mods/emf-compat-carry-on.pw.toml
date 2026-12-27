@@ -1,0 +1,13 @@
+name = "EMF Compat: Carry On"
+filename = "emf_compat_carry_on_fabric_26.1.2_2.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BPD5ZhBo/versions/s5DDmq28/emf_compat_carry_on_fabric_26.1.2_2.2.0.jar"
+hash-format = "sha512"
+hash = "aeea0cad27092d6684d6643152fc46903db2299a7901383e9a4242092157491d691b05b84fde3a51d747c39191b42fe991619759209abdad7a7e9cae14f78fdb"
+
+[update]
+[update.modrinth]
+mod-id = "BPD5ZhBo"
+version = "s5DDmq28"

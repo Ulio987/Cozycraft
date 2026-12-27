@@ -1,0 +1,13 @@
+name = "Smooth Loading Screen"
+filename = "smoothloadingscreen-1.1.4+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LkxC6kKT/versions/hUn9zGxM/smoothloadingscreen-1.1.4%2B26.1.jar"
+hash-format = "sha512"
+hash = "c4ccaf883165c90f57578f5bea677894cdc25a68142da975543399ed910d5b4e2a6f15ca52cf340dd4212a863c5f41508466c0ca4a831e762b7155ed22bfa708"
+
+[update]
+[update.modrinth]
+mod-id = "LkxC6kKT"
+version = "hUn9zGxM"

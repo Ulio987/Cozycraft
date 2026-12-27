@@ -1,0 +1,13 @@
+name = "Mine Menu"
+filename = "MineMenu-fabric-26.1.2-1.16.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6HtC1GYa/versions/tVg5ekGj/MineMenu-fabric-26.1.2-1.16.1.jar"
+hash-format = "sha512"
+hash = "08850cd5f19279227b685aa4f68cab1bafbb2e6f26e7c676cc5514e8903a2dd48d0ef9267ef7b1ab6363fbb388b85895d871c8346907dde57787511a4aa7fda9"
+
+[update]
+[update.modrinth]
+mod-id = "6HtC1GYa"
+version = "tVg5ekGj"

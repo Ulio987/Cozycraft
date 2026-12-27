@@ -1,0 +1,654 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-12-14_19-10-45",
+  "general": {
+    "prevent_structure_overlap": true,
+    "enable_global_spacing_and_separation_modifier": true,
+    "global_spacing_and_separation_modifier": 2.0
+  },
+  "structure_namespaces": [
+    {
+      "name": "global",
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": true,
+      "flatness_check_max_height_difference": 24,
+      "enable_biome_check": true,
+      "biome_check_mode": "STRICT"
+    },
+    {
+      "name": "mvs",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true
+    }
+  ],
+  "structures": [
+    {
+      "name": "minecraft:ancient_city",
+      "blacklisted_biomes": [
+        "terralith:cave/frostfire_caves"
+      ]
+    },
+    {
+      "name": "minecraft:jungle_pyramid",
+      "blacklisted_biomes": [
+        "terralith:amethyst_canyon",
+        "terralith:amethyst_rainforest",
+        "terralith:tropical_jungle"
+      ],
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "minecraft:monument",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": true
+    },
+    {
+      "name": "minecraft:village_desert",
+      "override_global_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": true
+    },
+    {
+      "name": "minecraft:village_plains",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "minecraft:village_savanna",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "minecraft:village_snowy",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "minecraft:village_taiga",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "mvs:acacia_log_pile",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true
+    },
+    {
+      "name": "mvs:cartographer_tower",
+      "blacklisted_biomes": [
+        "minecraft:mushroom_fields",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_ocean",
+        "minecraft:ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:warm_ocean",
+        "minecraft:stony_shore",
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:snowy_beach",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:windswept_hills",
+        "minecraft:windswept_forest",
+        "minecraft:beach",
+        "minecraft:dark_forest",
+        "minecraft:pale_garden",
+        "minecraft:savanna_plateau",
+        "minecraft:savanna",
+        "minecraft:jungle",
+        "minecraft:badlands",
+        "minecraft:desert",
+        "minecraft:wooded_badlands",
+        "minecraft:jagged_peaks",
+        "minecraft:stony_peaks",
+        "minecraft:frozen_river",
+        "minecraft:river",
+        "minecraft:ice_spikes",
+        "minecraft:sparse_jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:eroded_badlands",
+        "minecraft:windswept_savanna",
+        "minecraft:frozen_peaks",
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves",
+        "minecraft:deep_dark",
+        "terralith:cave/andesite_caves",
+        "terralith:cave/deep_caves",
+        "terralith:cave/diorite_caves",
+        "terralith:cave/fungal_caves",
+        "terralith:cave/granite_caves",
+        "terralith:cave/infested_caves",
+        "terralith:cave/mantle_caves",
+        "terralith:cave/thermal_caves",
+        "terralith:cave/tuff_caves",
+        "terralith:cave/underground_jungle",
+        "terralith:alpha_islands",
+        "terralith:alpha_islands_winter",
+        "terralith:amethyst_canyon",
+        "terralith:amethyst_rainforest",
+        "terralith:ancient_sands",
+        "terralith:arid_highlands",
+        "terralith:ashen_savanna",
+        "terralith:basalt_cliffs",
+        "terralith:bryce_canyon",
+        "terralith:caldera",
+        "terralith:cold_shrubland",
+        "terralith:desert_canyon",
+        "terralith:desert_oasis",
+        "terralith:desert_spires",
+        "terralith:emerald_peaks",
+        "terralith:fractured_savanna",
+        "terralith:frozen_cliffs",
+        "terralith:glacial_chasm",
+        "terralith:granite_cliffs",
+        "terralith:gravel_beach",
+        "terralith:gravel_desert",
+        "terralith:hot_shrubland",
+        "terralith:ice_marsh",
+        "terralith:jungle_mountains",
+        "terralith:lavender_forest",
+        "terralith:lavender_valley",
+        "terralith:lush_desert",
+        "terralith:lush_valley",
+        "terralith:mirage_isles",
+        "terralith:moonlight_grove",
+        "terralith:moonlight_valley",
+        "terralith:orchid_swamp",
+        "terralith:painted_mountains",
+        "terralith:red_oasis",
+        "terralith:rocky_jungle",
+        "terralith:rocky_mountains",
+        "terralith:rocky_shrubland",
+        "terralith:sakura_grove",
+        "terralith:sakura_valley",
+        "terralith:sandstone_valley",
+        "terralith:savanna_badlands",
+        "terralith:savanna_slopes",
+        "terralith:scarlet_mountains",
+        "terralith:snowy_badlands",
+        "terralith:stony_spires",
+        "terralith:tropical_jungle",
+        "terralith:valley_clearing",
+        "terralith:volcanic_crater",
+        "terralith:volcanic_peaks",
+        "terralith:warm_river",
+        "terralith:warped_mesa",
+        "terralith:white_cliffs",
+        "terralith:white_mesa",
+        "terralith:windswept_spires",
+        "terralith:wintry_forest",
+        "terralith:cave/frostfire_caves"
+      ],
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": true
+    },
+    {
+      "name": "mvs:rare_well",
+      "blacklisted_biomes": [
+        "minecraft:mushroom_fields",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_ocean",
+        "minecraft:ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:warm_ocean",
+        "minecraft:stony_shore",
+        "minecraft:snowy_slopes",
+        "minecraft:snowy_plains",
+        "minecraft:snowy_beach",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:grove",
+        "minecraft:windswept_hills",
+        "minecraft:snowy_taiga",
+        "minecraft:windswept_forest",
+        "minecraft:taiga",
+        "minecraft:plains",
+        "minecraft:meadow",
+        "minecraft:beach",
+        "minecraft:forest",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:flower_forest",
+        "minecraft:birch_forest",
+        "minecraft:savanna_plateau",
+        "minecraft:savanna",
+        "minecraft:badlands",
+        "minecraft:desert",
+        "minecraft:wooded_badlands",
+        "minecraft:jagged_peaks",
+        "minecraft:stony_peaks",
+        "minecraft:frozen_river",
+        "minecraft:river",
+        "minecraft:ice_spikes",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:sunflower_plains",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:eroded_badlands",
+        "minecraft:windswept_savanna",
+        "minecraft:frozen_peaks",
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves",
+        "minecraft:deep_dark",
+        "terralith:cave/andesite_caves",
+        "terralith:cave/deep_caves",
+        "terralith:cave/diorite_caves",
+        "terralith:cave/fungal_caves",
+        "terralith:cave/granite_caves",
+        "terralith:cave/infested_caves",
+        "terralith:cave/mantle_caves",
+        "terralith:cave/thermal_caves",
+        "terralith:cave/tuff_caves",
+        "terralith:cave/underground_jungle",
+        "terralith:alpha_islands",
+        "terralith:alpha_islands_winter",
+        "terralith:alpine_grove",
+        "terralith:alpine_highlands",
+        "terralith:amethyst_canyon",
+        "terralith:amethyst_rainforest",
+        "terralith:ancient_sands",
+        "terralith:arid_highlands",
+        "terralith:ashen_savanna",
+        "terralith:basalt_cliffs",
+        "terralith:birch_taiga",
+        "terralith:blooming_plateau",
+        "terralith:blooming_valley",
+        "terralith:brushland",
+        "terralith:bryce_canyon",
+        "terralith:caldera",
+        "terralith:cloud_forest",
+        "terralith:cold_shrubland",
+        "terralith:desert_canyon",
+        "terralith:desert_oasis",
+        "terralith:desert_spires",
+        "terralith:emerald_peaks",
+        "terralith:forested_highlands",
+        "terralith:fractured_savanna",
+        "terralith:frozen_cliffs",
+        "terralith:glacial_chasm",
+        "terralith:granite_cliffs",
+        "terralith:gravel_beach",
+        "terralith:gravel_desert",
+        "terralith:haze_mountain",
+        "terralith:highlands",
+        "terralith:hot_shrubland",
+        "terralith:ice_marsh",
+        "terralith:lavender_forest",
+        "terralith:lavender_valley",
+        "terralith:lush_desert",
+        "terralith:lush_valley",
+        "terralith:mirage_isles",
+        "terralith:moonlight_grove",
+        "terralith:moonlight_valley",
+        "terralith:painted_mountains",
+        "terralith:red_oasis",
+        "terralith:rocky_jungle",
+        "terralith:rocky_mountains",
+        "terralith:rocky_shrubland",
+        "terralith:sakura_grove",
+        "terralith:sakura_valley",
+        "terralith:sandstone_valley",
+        "terralith:savanna_badlands",
+        "terralith:savanna_slopes",
+        "terralith:scarlet_mountains",
+        "terralith:shield",
+        "terralith:shield_clearing",
+        "terralith:shrubland",
+        "terralith:siberian_grove",
+        "terralith:siberian_taiga",
+        "terralith:snowy_badlands",
+        "terralith:snowy_cherry_grove",
+        "terralith:snowy_maple_forest",
+        "terralith:snowy_shield",
+        "terralith:steppe",
+        "terralith:stony_spires",
+        "terralith:temperate_highlands",
+        "terralith:tropical_jungle",
+        "terralith:valley_clearing",
+        "terralith:volcanic_crater",
+        "terralith:volcanic_peaks",
+        "terralith:warm_river",
+        "terralith:warped_mesa",
+        "terralith:white_cliffs",
+        "terralith:white_mesa",
+        "terralith:windswept_spires",
+        "terralith:wintry_forest",
+        "terralith:wintry_lowlands",
+        "terralith:yellowstone",
+        "terralith:yosemite_cliffs",
+        "terralith:yosemite_lowlands",
+        "terralith:cave/frostfire_caves"
+      ]
+    },
+    {
+      "name": "terralith:desert_outpost",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:fortified_desert_village",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:fortified_village",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:glacial_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:igloo",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:mage_complex",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:mage_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:mage_tower_autumn",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:mage_tower_spring",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:mage_tower_summer",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:mage_tower_winter",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:rubble_desert",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:rubble_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:rubble_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:rubble_mesa",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:rubble_mountain",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:rubble_taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:spire",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground/frosted_dungeon",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground/giant_bee_hive",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground/mining_outpost",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground/oak_cabin",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground/old_refinery",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground/sunken_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground/witch_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:underground_cabin",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:valley_lodge",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:witch_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "totw_modded:nether",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/pillager_outpost_mediterranean",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/village_classic",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/village_iberian",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/village_mediterranean",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/village_nilotic",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/village_swedish",
+      "exclude_from_overlap_prevention": true,
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/village_tudor",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:exclusives/village_wandering_trader_camp",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:pillager_outpost_flower_forest",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_badlands",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_beach",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_flower_forest",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "towns_and_towers:village_grove",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_jungle",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_meadow",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_mushroom_fields",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_ocean",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_savanna_plateau",
+      "is_disabled": true
+    },
+    {
+      "name": "towns_and_towers:village_snowy_slopes",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_snowy_taiga",
+      "blacklisted_biomes": [
+        "terralith:forested_highlands",
+        "terralith:shield",
+        "terralith:shield_clearing"
+      ],
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_sunflower_plains",
+      "blacklisted_biomes": [
+        "terralith:steppe"
+      ],
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_swamp",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "towns_and_towers:village_wooded_badlands",
+      "override_global_flatness_check": true
+    },
+    {
+      "name": "trek:overworld/very_rare/farm_island",
+      "exclude_from_overlap_prevention": true,
+      "override_global_flatness_check": true
+    }
+  ],
+  "structure_sets": [
+    {
+      "name": "betteroceanmonuments:ocean_monument",
+      "spacing": 200,
+      "separation": 100,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "joshie:village_ocean",
+      "spacing": 256,
+      "separation": 172,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:desert_pyramids",
+      "spacing": 64,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:end_cities",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:jungle_temples",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:mineshafts",
+      "frequency": 0.002
+    },
+    {
+      "name": "minecraft:nether_complexes",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:nether_fossils",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:ocean_monuments",
+      "spacing": 128,
+      "separation": 20
+    },
+    {
+      "name": "minecraft:ocean_ruins",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:pillager_outposts",
+      "structure_weights": {
+        "minecraft:pillager_outpost": 3
+      }
+    },
+    {
+      "name": "minecraft:ruined_portals",
+      "spacing": 80,
+      "separation": 30,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:shipwrecks",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:swamp_huts",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:trail_ruins",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:villages",
+      "spacing": 102,
+      "separation": 24,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:woodland_mansions",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "totw_modded:overworld",
+      "spacing": 75,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "towns_and_towers:other",
+      "spacing": 96,
+      "separation": 48
+    },
+    {
+      "name": "towns_and_towers:towers",
+      "frequency": 1.0
+    },
+    {
+      "name": "towns_and_towers:towns",
+      "spacing": 96,
+      "separation": 24,
+      "override_global_spacing_and_separation_modifier": true
+    }
+  ],
+  "structure_template_pools": []
+}

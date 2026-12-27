@@ -1,0 +1,13 @@
+name = "In Control!"
+filename = "incontrol-fabric-26.1.2-10.6.0-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "97af2fd023b38294a30ae181d3dd9c4324208fae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10471929
+project-id = 257356

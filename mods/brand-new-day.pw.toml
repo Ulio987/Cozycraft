@@ -1,0 +1,13 @@
+name = "Brand New Day"
+filename = "brandnewday-26.1.2-1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/L1kuA1jq/versions/a7jL5TuW/brandnewday-26.1.2-1.2.jar"
+hash-format = "sha512"
+hash = "9af856c554b31370861bb2986ac22d194e8fcae4a91c4ec7868c36489c657c8a99c2692a2763df4c634af5742f7619b99ad9b2337d6854e71a4b87bdd6ceb378"
+
+[update]
+[update.modrinth]
+mod-id = "L1kuA1jq"
+version = "a7jL5TuW"

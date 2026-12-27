@@ -1,0 +1,28 @@
+{
+  "title": "cozycraft.questlog.quest.end_compass_stronghold.title",
+  "description": "cozycraft.questlog.quest.end_compass_stronghold.desc",
+  "icon": {
+    "item": "minecraft:end_portal_frame"
+  },
+  "chapter": "end_compass",
+  "sort_order": 3,
+  "completed_sound": "minecraft:entity.player.levelup",
+  "objectives": [
+    {
+      "type": "questlog:visit_structure",
+      "name": "cozycraft.questlog.quest.end_compass_stronghold.obj.0",
+      "structure": "minecraft:stronghold",
+      "required_amount": 1,
+      "translatable": true
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:end_compass_compass",
+      "required_amount": 1
+    }
+  ],
+  "rewards": [],
+  "translatable": true
+}

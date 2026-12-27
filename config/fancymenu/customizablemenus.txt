@@ -1,0 +1,302 @@
+type = customizablemenus
+
+net.minecraft.client.gui.screens.worldselection.SelectWorldScreen {
+}
+
+dev.tr7zw.trender.gui.client.AbstractConfigScreen$1 {
+}
+
+net.irisshaders.iris.gui.screen.ShaderPackScreen {
+}
+
+com.terraformersmc.modmenu.gui.ModMenuOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen {
+}
+
+com.mojang.realmsclient.RealmsMainScreen {
+}
+
+net.minecraft.client.gui.screens.worldselection.CreateWorldScreen {
+}
+
+com.terraformersmc.modmenu.gui.ModsScreen {
+}
+
+net.minecraft.client.gui.screens.packs.PackSelectionScreen {
+}
+
+net.neoforged.neoforge.client.gui.ConfigurationScreen {
+}
+
+yalter.mousetweaks.ConfigScreen {
+}
+
+net.minecraft.client.gui.screens.ConfirmLinkScreen {
+}
+
+net.minecraft.client.gui.screens.ConfirmScreen {
+}
+
+traben.entity_texture_features.config.screens.ETFConfigScreenMain {
+}
+
+traben.tconfig.gui.TConfigScreenList {
+}
+
+net.minecraft.client.gui.screens.LevelLoadingScreen {
+}
+
+net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen {
+}
+
+net.minecraft.client.gui.screens.ProgressScreen {
+}
+
+net.minecraft.client.gui.screens.ConnectScreen {
+}
+
+net.minecraft.client.gui.screens.GenericMessageScreen {
+}
+
+net.minecraft.client.gui.screens.options.OptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.SkinCustomizationScreen {
+}
+
+net.minecraft.client.gui.screens.worldselection.EditWorldScreen {
+}
+
+net.minecraft.client.gui.screens.options.SoundOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.MouseSettingsScreen {
+}
+
+net.minecraft.client.gui.screens.options.AccessibilityOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.OnlineOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.ChatOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.LanguageSelectScreen {
+}
+
+net.minecraft.client.gui.screens.options.FontOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.CreditsAndAttributionScreen {
+}
+
+net.minecraft.client.gui.screens.DirectJoinServerScreen {
+}
+
+net.neoforged.neoforge.client.gui.ConfigurationScreen$ConfigurationSectionScreen {
+}
+
+icyllis.modernui.mc.SimpleScreen {
+}
+
+net.minecraft.client.gui.screens.DisconnectedScreen {
+}
+
+net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl$PackConfirmScreen {
+}
+
+net.minecraft.client.gui.screens.ManageServerScreen {
+}
+
+team.creative.creativecore.client.ModMenuImpl$1 {
+}
+
+me.shedaniel.clothconfig2.gui.ClothConfigScreen {
+}
+
+com.mrcrayfish.configured.client.screen.ModConfigSelectionScreen {
+}
+
+org.anti_ad.mc.common.gui.screen.ConfigScreenBase {
+}
+
+io.github.fishstiz.cursors_extended.gui.screen.ConfigurationScreen {
+}
+
+dev.isxander.controlify.gui.screen.ControlifySettingsScreen {
+}
+
+fuzs.puzzleslib.fabric.impl.client.config.FabricConfigurationScreen {
+}
+
+com.thecsdev.commonmc.api.client.gui.screen.TScreenWrapper {
+}
+
+technology.roughness.whitenoise.config.client.screen.ConfigurationScreen {
+}
+
+com.illusivesoulworks.spectrelib.config.client.screen.ModConfigSelectScreen {
+}
+
+me.pepperbell.continuity.client.config.ContinuityConfigScreen {
+}
+
+technology.roughness.whitenoise.config.client.screen.ConfigurationScreen$ConfigurationSectionScreen {
+}
+
+fuzs.puzzleslib.fabric.impl.client.config.FabricConfigurationScreen$CustomConfigurationSectionScreen {
+}
+
+com.illusivesoulworks.spectrelib.config.client.screen.EditConfigScreen {
+}
+
+com.mrcrayfish.configured.client.screen.ConfigScreen {
+}
+
+fr.madu59.fwa.config.configscreen.FancyWorldAnimationsConfigScreen {
+}
+
+xyz.faewulf.lib.util.config.infoScreen.ModInfoScreen {
+}
+
+com.natamus.collective_common_fabric.config.DuskConfig$DuskConfigScreen {
+}
+
+xyz.faewulf.lib.util.config.ConfigScreen.ConfigScreen {
+}
+
+vectorwing.farmersdelight.refabricated.mlconfigs.fabric.FabricConfigListScreen {
+}
+
+snownee.jade.gui.HomeConfigScreen {
+}
+
+snownee.jade.gui.WailaConfigScreen {
+}
+
+snownee.jade.gui.PluginsConfigScreen {
+}
+
+snownee.jade.gui.ProfileConfigScreen {
+}
+
+fi.dy.masa.malilib.MaLiLibConfigGui {
+}
+
+me.fzzyhmstrs.fzzy_config.screen.internal.ConfigScreen {
+}
+
+org.embeddedt.modernfix.screen.ModernFixConfigScreen {
+}
+
+fr.madu59.obe.client.config.configscreen.OptimisedBlockEntitiesConfigScreen {
+}
+
+nx.pingwheel.common.screen.SettingsScreen {
+}
+
+me.shedaniel.rei.impl.client.gui.config.REIConfigScreen {
+}
+
+io.github.smajloslovakian.smoothscroll.menu.SmoothScrollConfigScreen {
+}
+
+dev.xef2.visualkeymap.gui.screen.VisualKeymapScreen {
+}
+
+fi.dy.masa.tweakeroo.gui.GuiConfigs {
+}
+
+net.stardustlabs.terralith.gui.TerralithConfigScreen {
+}
+
+dev.worldgen.apollib.client.gui.ApollibConfigScreen {
+}
+
+me.juancarloscp52.spyglass_improvements.client.SpyglassConfigurationScreen {
+}
+
+dev.imb11.sounds.gui.SoundsConfigScreen {
+}
+
+dev.shwg.smoothswapping.config.ConfigScreen {
+}
+
+io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen {
+}
+
+net.minecraft.client.gui.screens.worldselection.WorldCreationGameRulesScreen {
+}
+
+net.minecraft.client.gui.screens.worldselection.ExperimentsScreen {
+}
+
+com.blamejared.controlling.client.NewKeyBindsScreen {
+}
+
+fuzs.puzzleslib.fabric.impl.client.config.FabricConfigurationScreen$CustomConfigurationListScreen {
+}
+
+com.leonardoinc22.shortgrass.fabric.GrassierGrassConfigScreen {
+}
+
+pigcart.cosycritters.config.gui.ConfigScreen {
+}
+
+pigcart.cosycritters.config.gui.BirdListScreen {
+}
+
+net.pneumono.pneumonocore.config_api.screen.ClientConfigOptionsScreen {
+}
+
+de.zannagh.eunomia.client.gui.screens.EunomiaSettingsScreen {
+}
+
+com.ji.afkcinematic.config.ConfigScreen {
+}
+
+net.minecraft.client.gui.screens.GenericWaitingScreen {
+}
+
+strm.emfcompat.core.client.ConfigScreen {
+}
+
+dev.isxander.yacl3.gui.controllers.PopupControllerScreen {
+}
+
+net.minecraft.client.gui.screens.BackupConfirmScreen {
+}
+
+net.minecraft.client.gui.screens.options.controls.ControlsScreen {
+}
+
+de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen {
+}
+
+de.zannagh.armorhider.client.gui.screens.AdvancedArmorHiderSettingsScreen {
+}
+
+net.bivrik.fancytoasts.client.gui.screen.FancyToastsScreen {
+}
+
+net.bivrik.fancytoasts.client.gui.screen.GeneralConfigScreen {
+}
+
+net.bivrik.fancytoasts.client.gui.screen.ToastConfigScreen {
+}
+
+net.bivrik.fancytoasts.client.gui.screen.ToastsFilteringScreen {
+}
+
+mt.client.ui.config.MidnightThoughtsConfigScreen {
+}
+
+mt.client.ui.config.ConfigSectionScreen {
+}
+
+net.minecraft.client.gui.screens.TitleScreen {
+}
+

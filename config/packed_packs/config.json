@@ -1,0 +1,31 @@
+{
+  "devMode": false,
+  "showActionBar": true,
+  "hideIncompatible": false,
+  "sort": "VANILLA",
+  "maxWidth": 0,
+  "resourcepacks": {
+    "applyOnClose": true,
+    "replaceOriginal": true,
+    "hideIncompatibleWarnings": true,
+    "additionalFolders": [],
+    "foldersModuleByDefault": false,
+    "swapFolderActions": "NO",
+    "rememberLastViewedProfile": false,
+    "profileOrder": [
+      "Cozycraft",
+      "未命名的预设",
+      "未命名的预设 (1)",
+      "未命名的预设 (2)"
+    ]
+  },
+  "datapacks": {
+    "replaceOriginal": true,
+    "hideIncompatibleWarnings": true,
+    "additionalFolders": [],
+    "foldersModuleByDefault": false,
+    "swapFolderActions": "NO",
+    "rememberLastViewedProfile": true,
+    "profileOrder": []
+  }
+}

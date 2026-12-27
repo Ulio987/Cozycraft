@@ -1,0 +1,516 @@
+{
+	"dynamicOnLoad": false,
+	"ticksRevealed": 60,
+	"animationMove": true,
+	"animationFade": true,
+	"animationSpeed": 2.0,
+	"revealType": "Stacked",
+	"animationSpeeds": {
+		"moveIn": 0.0,
+		"moveOut": 2.5,
+		"fadeIn": 0.0,
+		"fadeOut": 2.5
+	},
+	"minimumAlpha": 0.0,
+	"maximumAlpha": 1.0,
+	"events": {
+		"onScreenOpen": "Nothing",
+		"onMoving": "Nothing",
+		"onStandingStill": "Nothing",
+		"onPauseScreen": "Nothing",
+		"onSneaking": "Nothing",
+		"onFlying": "Nothing",
+		"onUsingItem": false,
+		"onMining": false
+	},
+	"elements": {
+		"immersiveoverlays:moon": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"architectury:render_hud": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:tooltip": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0
+		},
+		"immersiveoverlays:wind": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"easymagic:chiseled_bookshelf_tooltip": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"creativecore:gui": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"brewinandchewin:intoxication_overlay": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"horseman:horse_stats_tooltip": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"immersiveoverlays:temperature": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"autohud:chat_indicator": {
+			"displayIndicator": true,
+			"maximumAlpha": 1.0
+		},
+		"minecraft:crosshair": {
+			"crosshairAlwaysVisible": [
+				"minecraft:bow",
+				"minecraft:crossbow",
+				"minecraft:trident"
+			],
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onChange": true,
+			"maximumAlpha": 1.0,
+			"dynamic": true
+		},
+		"brewinandchewin:tipsy_overlay": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"hmi_animations:debug_info": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"hmi_animations:lua_debug_widgets": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"exposure:camera_stand_tooltip": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:hotbar": {
+			"maximumMoveHotbar": 1.0,
+			"minimumAlpha": 0.0,
+			"onChange": true,
+			"onSlotChange": true,
+			"durabilityPercentage": 0.1,
+			"onDamageChange": false,
+			"onStackSizeChange": false,
+			"maximumFadeHotbarItems": 0.0,
+			"alwaysHidden": false,
+			"onLowDurability": true,
+			"maximumAlpha": 1.0,
+			"durabilityTotal": 20,
+			"dynamic": true
+		},
+		"supplementaries:hud": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"happy_ghasts_boost:display": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:status_effects": {
+			"hidePersistentStatusEffects": true,
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onChange": true,
+			"showHiddenStatusEffects": false,
+			"maximumAlpha": 1.0,
+			"dynamic": true
+		},
+		"midnightthoughts:well_rested_hud": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"plasmovoice:hud": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"jade:main": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"immersiveoverlays:compass": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"xaerohud:hud": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:scoreboard": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onTeamChange": true,
+			"onScoreChange": true,
+			"maximumAlpha": 1.0,
+			"onTitleChange": true,
+			"dynamic": true
+		},
+		"minecraft:title": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0
+		},
+		"enhancedcelestials2core:lunar_tint": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:subtitle": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0
+		},
+		"minecraft:overlay_message": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0,
+			"dynamic": true
+		},
+		"minecraft:boss_bar": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0,
+			"dynamic": true
+		},
+		"immersiveoverlays:speed": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"brandnewday:new_day": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:info_bar": {
+			"minimumAlpha": 0.0,
+			"revealLocatorBarWhenNearby": 32,
+			"revealExperienceBarWithLevel": true,
+			"alwaysHidden": false,
+			"onChange": true,
+			"maximumAlpha": 1.0,
+			"dynamic": true
+		},
+		"minecraft:player_list": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0
+		},
+		"diorama:minimap": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"enhancedcelestials2core:debug_overlay": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:armor_bar": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onChange": "Changing",
+			"maximumAlpha": 1.0,
+			"revealBelow": 0.0,
+			"dynamic": true,
+			"revealWhenHoldingArmorItem": true
+		},
+		"minecraft:air_bar": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onChange": "Changing",
+			"maximumAlpha": 1.0,
+			"revealBelow": 0.3,
+			"dynamic": true
+		},
+		"civil:zone_transition_overlay": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:health_bar": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onChange": "Changing",
+			"maximumAlpha": 1.0,
+			"revealBelow": 0.3,
+			"revealWhenHoldingHealingItem": true,
+			"dynamic": true
+		},
+		"loot_journal:pickup_component": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"livingwind:wind_debug": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:experience_level": {
+			"revealOnTargetingEnchantingBlock": true,
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onChange": true,
+			"revealOnTargetingList": [
+				"minecraft:enchanting_table",
+				"#minecraft:anvil"
+			],
+			"maximumAlpha": 1.0,
+			"dynamic": true,
+			"revealWithHotbar": true
+		},
+		"civil:undying_anchor_overlay": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:food_bar": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"revealWhenHoldingConsumableItem": true,
+			"onChange": "Changing",
+			"maximumAlpha": 1.0,
+			"revealBelow": 0.3,
+			"visibleWhenRiding": true,
+			"dynamic": true
+		},
+		"minecraft:mount_health_bar": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"onChange": "Changing",
+			"maximumAlpha": 1.0,
+			"revealBelow": 0.3,
+			"dynamic": true
+		},
+		"diorama:waypoints": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"controlify:button_guide": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"immersiveoverlays:biome": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"midnightthoughts:sleeping_players_hud": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "minecraft:hotbar",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"midnightthoughts:sleep_overlay": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"immersiveoverlays:clock": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"hmi_animations:animation_timing": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:closed_captions": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0
+		},
+		"ji-afk-cinematic:letterbox": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"hmi_animations:legacy_debug_text": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"synchronizeWith": "autohud:none",
+			"unlink": false,
+			"maximumAlpha": 1.0,
+			"overrideDirection": false,
+			"direction": "NONE"
+		},
+		"minecraft:chat": {
+			"minimumAlpha": 0.0,
+			"alwaysHidden": false,
+			"maximumAlpha": 1.0,
+			"showChatInBed": true,
+			"dynamic": true,
+			"showLeaveBedButton": true
+		}
+	}
+}

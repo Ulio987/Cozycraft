@@ -1,0 +1,13 @@
+name = "[Particle Effects] Particles Updated"
+filename = "§aParticles Updated 26.2 §8(0.7) by zdkrr.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/F9wQuVGZ/versions/z91iEHa2/%C2%A7aParticles%20Updated%2026.2%20%C2%A78%280.7%29%20by%20zdkrr.zip"
+hash-format = "sha512"
+hash = "266adc4a177f364e3e951b083daba0aaba7d11d23b46a1ba3470642556ae06f5028c6aa1694651ee9346673ea95c2ecd0a6676c9c0868f18089d2ea00322c006"
+
+[update]
+[update.modrinth]
+mod-id = "F9wQuVGZ"
+version = "z91iEHa2"

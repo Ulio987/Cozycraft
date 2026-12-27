@@ -1,0 +1,67 @@
+# Cozycraft | UTF-8 | 每行一个资源包 ID，低优先级在前，游戏列表顶部的包写在最后。
+# 空行和 # 注释忽略。确认恢复时，启用清单中可用的资源包，停用清单外可选包。
+# 保留 vanilla 和水野本体。外部文件需 file/ 前缀，名称区分大小写。
+vanilla
+pfm-asset-resources
+holdmyitems:pack_test
+pulse-trims-runtime
+generated/fragmentum_layer
+continuity:glass_pane_culling_fix
+moonlight:merged_pack
+cozy_pethome_patch:lang_overrides
+serilum_mod_translations
+file/ji-afk-cinematic-local
+file/ImmersiveOverlays-Terralith&Incendium&Nullscape.zip
+file/Cozycraft Chinese Translation Pacther.zip
+file/waystones_26.2.zip
+eclipticseasons_bundles:es_x_terralith
+file/EvenBetterEnchants_v3_1.21.5+.zip
+file/LowOnFire v26.2§8.zip
+file/§6§lCC Click Sound §e§l26.1+.zip
+file/Cozycraft UI Click Split.zip
+file/Icons - Enchantments v.1.2.zip
+file/Icons - Effects v.1.2.zip
+file/Mizunos 16 Craft JE_1.20.4-1.0_230105.zip
+file/Mizunos 16 Craft CIT.zip
+file/Marcraft_CIT_v1.0.zip
+file/Moondrop CIT v.1.0.2 [zip file fix].zip
+file/heritage-cit-v1-2.zip
+file/hananacraft-v1-3-4.zip
+file/Melodys Cute Witches 1.0.2_26.1.zip
+file/Modern Mizunos v0.5.2.zip
+file/FreshAnimations_v1.11.2_26.1.zip
+file/FA+Player-v1.1.zip
+file/FA+Player_Expressions-v1.2.zip
+file/Mizuno-x-Fresh-Animations-5.3-26.1.zip
+file/Mizuno-Animal-Guards-1.0.0-26.1.2.zip
+file/-Fresh Supplemetaries.zip
+file/Mizuno Chef's Delight.zip
+file/Tinker_1.21.11-1.0.zip
+file/Mizunos Tweaks.zip
+file/Mizuno's x Comforts 1.1.zip
+file/Modded Mizuno -  Supplementaries.zip
+file/Mizuno's x Farmer's Delight 1.5.zip
+file/Mizuno's x Rustic Delight 1.2.zip
+file/Mizuno's x Display Delight.zip
+file/Mizuno Eating Animation 2.6.zip
+file/Mizuno's Better Crops 1.2.zip
+file/Waystones 26.2 - Mizuno.zip
+file/Mizuno Connected Texture 2.8.zip
+file/Mizuno's Connected Glass 1.6.zip
+cozy_resource_compat:s33r_core_tweaks
+cozy_resource_compat:s33r_normal_terracotta
+file/Mizuno's x Brewin' And Chewin'.zip
+file/appleskin for mizunos.zip
+file/Simple Boss Bars.zip
+file/Mizuno 3D Cave Vines.zip
+file/Cozycraft Mizuno's Light Mode Extended.zip
+file/§2Cute Happy Ghast.zip
+file/Mini Cursors Light V1.0-1.21.11.zip
+file/§aParticles Updated 26.2 §8(0.7) by zdkrr.zip
+file/GuardSounds.zip
+file/Gentler Weather Sounds 2.3.0.zip
+file/simple-3d-chain.zip
+file/[PatPat] Meow-Meow.zip
+file/Cozycraft Xaero Icon Patcher.zip
+file/Cozycraft Patcher.zip
+file/mod-descriptions-v12.0.zip

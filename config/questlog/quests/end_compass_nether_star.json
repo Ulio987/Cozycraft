@@ -1,0 +1,32 @@
+{
+  "title": "cozycraft.questlog.quest.end_compass_nether_star.title",
+  "description": "cozycraft.questlog.quest.end_compass_nether_star.desc",
+  "icon": {
+    "item": "minecraft:nether_star"
+  },
+  "chapter": "end_compass",
+  "sort_order": 2,
+  "completed_sound": "minecraft:entity.player.levelup",
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:nether_star",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:end_compass_intro",
+      "required_amount": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "levels": false
+    }
+  ],
+  "translatable": true
+}

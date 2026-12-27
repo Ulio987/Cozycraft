@@ -1,0 +1,2 @@
+# Preserve exact bytes so Packwiz SHA-256 hashes match across Windows, macOS, and Linux
+* -text

@@ -1,0 +1,39 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Persistent Inventory Search -> Config",
+	"Enable Persistent Inventory Search": {
+		"//": "Whether Persistent Inventory Search is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"keepSearchQuery": {
+		"//": "Whether the creative search query is kept when switching tabs or closing the inventory.",
+		"value": true
+	},
+	"selectKeptSearchQuery": {
+		"//": "Whether the kept search query is selected, so typing a new search replaces it.",
+		"value": true
+	},
+	"keepSearchTabScrollPosition": {
+		"//": "Whether the search tab keeps its scroll position.",
+		"value": true
+	},
+	"keepOtherTabsScrollPosition": {
+		"//": "Whether the other creative tabs keep their scroll position.",
+		"value": true
+	},
+	"keepRecipeBookSearchQuery": {
+		"//": "Whether the recipe book search query is kept when closing the screen.",
+		"value": true
+	},
+	"keepRecipeBookTab": {
+		"//": "Whether the recipe book keeps its selected tab when closing the screen.",
+		"value": true
+	},
+	"focusRecipeBookSearchOnOpen": {
+		"//": "Whether the recipe book search box is focused when it opens. The inventory key then types into it instead of closing the screen.",
+		"value": false
+	},
+	"rightClickClearsSearch": {
+		"//": "Whether right-clicking the creative or recipe book search box clears it.",
+		"value": true
+	}
+}

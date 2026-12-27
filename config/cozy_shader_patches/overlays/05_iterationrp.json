@@ -1,0 +1,20 @@
+{
+  "matchAny": ["iteration"],
+  "file": "block.properties",
+  "skipIfPresentAnywhere": true,
+  "appendTokens": {
+    "block.7010": [
+      "%rusticdelight:swayable",
+      "rusticdelight:bell_peppers",
+      "rusticdelight:pale_bell_peppers",
+      "rusticdelight:dark_bell_peppers",
+      "rusticdelight:coffee",
+      "rusticdelight:cotton",
+      "rusticdelight:wild_bell_peppers",
+      "rusticdelight:wild_pale_bell_peppers",
+      "rusticdelight:wild_dark_bell_peppers",
+      "rusticdelight:wild_coffee",
+      "rusticdelight:wild_cotton"
+    ]
+  }
+}

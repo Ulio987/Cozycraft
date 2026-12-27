@@ -1,0 +1,16 @@
+{
+  "musicDelayLength2": "SONGPACK_DEFAULT",
+  "musicSwitchSpeed2": "SONGPACK_DEFAULT",
+  "debugModeEnabled": false,
+  "loadedUserSongpack": "ACWW-songpack",
+  "blacklistedDimensions": [],
+  "savedHomePositions": {
+    "saved": {
+      "x": -856.5,
+      "y": 123.5625,
+      "z": -12.5
+    }
+  },
+  "soundsMuteMusic": [],
+  "hasForcedInitialVolume": true
+}

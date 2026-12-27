@@ -1,0 +1,13 @@
+name = "Sodium Config Presets"
+filename = "sodium_config_presets-1.0.0+26.1.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vDRQ9P4P/versions/QnK3nJKs/sodium_config_presets-1.0.0%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "fcfe04c75da0952b52029d6e8f4d81cbc45a558c94d99844246165db1900a3827fbd386f89718c305693113b171eab3ec3a736fb57360754549010431cc94f49"
+
+[update]
+[update.modrinth]
+mod-id = "vDRQ9P4P"
+version = "QnK3nJKs"

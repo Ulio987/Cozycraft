@@ -1,0 +1,13 @@
+name = "Cute Happy Ghast"
+filename = "§2Cute Happy Ghast.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/o5IJ03oW/versions/i2wBPG6X/%C2%A72Cute%20Happy%20Ghast.zip"
+hash-format = "sha512"
+hash = "44590d0cef033bb2a84ff7ee68a63366dde2e255d371b5ac41f707e509e6e76067a6a3cadaea983a9b9afe264a09f8161f1aa19c206863fa7dd1e59db7a95927"
+
+[update]
+[update.modrinth]
+mod-id = "o5IJ03oW"
+version = "i2wBPG6X"

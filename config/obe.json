@@ -1,0 +1,7 @@
+{
+  "bed_ambient_occlusion": "false",
+  "optimized_bell": "false",
+  "chest_ambient_occlusion": "true",
+  "optimized_lectern": "false",
+  "optimized_shulker_box": "false"
+}

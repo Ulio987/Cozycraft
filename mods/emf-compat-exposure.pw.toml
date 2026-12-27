@@ -1,0 +1,8 @@
+name = "EMF Compat: Exposure (26.1.2 Port)"
+filename = "emf-compat-exposure-fabric-26.1.2-1.0.0-port.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Ulio987/emf-compat-26.1.2-port/releases/download/v26.1.2-port.1/emf-compat-exposure-fabric-26.1.2-1.0.0-port.1.jar"
+hash-format = "sha512"
+hash = "b39fb181c7395e2bcdde51c632a5632153aeb2cd3072237878fd2c7937fb20e05bc5286af1f619f37f2498f5762b2beba9fed058436c3ce8f9972f11136a2055"

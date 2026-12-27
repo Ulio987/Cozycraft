@@ -1,0 +1,8 @@
+{
+  "configVersion": 1,
+  "booleans": {
+    "torso.motion": false,
+    "motion.inertia": false
+  },
+  "numbers": {}
+}

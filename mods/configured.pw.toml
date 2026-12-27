@@ -1,0 +1,13 @@
+name = "Configured"
+filename = "configured-fabric-26.1.2-2.7.5.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "04ce09121f302d564f767390d3b673e32b660a96"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7943179
+project-id = 457570

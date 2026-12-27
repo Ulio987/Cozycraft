@@ -1,0 +1,13 @@
+name = "PatPat [Mod & Plugin]"
+filename = "PatPat-1.3.1+26.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dw7LChq9/versions/6x7D8Zul/PatPat-1.3.1%2B26.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "8dda6690b156d8aabf5d6807dbb869e317fd4510ef3c427de95458fdff8f03799497137455fd51b5cf04dcc5927daf9fe893c56c83377ff82909fad3a7d91f35"
+
+[update]
+[update.modrinth]
+mod-id = "dw7LChq9"
+version = "6x7D8Zul"

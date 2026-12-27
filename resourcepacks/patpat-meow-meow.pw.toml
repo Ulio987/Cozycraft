@@ -1,0 +1,13 @@
+name = "[PatPat] Meow-Meow"
+filename = "[PatPat] Meow-Meow.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sceiJyXz/versions/getMOmcq/%5BPatPat%5D%20Meow-Meow.zip"
+hash-format = "sha512"
+hash = "71f6da08194d95b7b3f40d2b483b20d405a2228b478306ebc7d04b3dae633f962bcc28ff019455cb91f36f1bf8e2479cb96364d39089a9e43a313768b37ea469"
+
+[update]
+[update.modrinth]
+mod-id = "sceiJyXz"
+version = "getMOmcq"

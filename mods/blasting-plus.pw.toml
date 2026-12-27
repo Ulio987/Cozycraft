@@ -1,0 +1,13 @@
+name = "Blasting Plus"
+filename = "blasting-plus-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bSKJNoQF/versions/F9PfZcNB/blasting-plus-1.4.1.jar"
+hash-format = "sha512"
+hash = "2e728ccc7216a7e96e18a0b63bfb3be57ce411b23a014a863fad17f7e92187496501d3e31a3e12e584e3577cb185d136120ba3c65a83737e2b4184ccfab80ff1"
+
+[update]
+[update.modrinth]
+mod-id = "bSKJNoQF"
+version = "F9PfZcNB"

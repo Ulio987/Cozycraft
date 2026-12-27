@@ -1,0 +1,11 @@
+{
+  "trashslot:toggle": {
+    "modifiers": []
+  },
+  "trashslot:delete_all": {
+    "modifiers": []
+  },
+  "trashslot:delete": {
+    "modifiers": []
+  }
+}

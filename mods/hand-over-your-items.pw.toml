@@ -1,0 +1,13 @@
+name = "Hand Over Your Items"
+filename = "handoveryouritems-26.1.2-4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z9RMqaGu/versions/2UK8TZOl/handoveryouritems-26.1.2-4.1.jar"
+hash-format = "sha512"
+hash = "71a7c21b53f3c8b1b2ec7d58c456148e76a26c08d3c3c6c229cb7ca858d22bd5d10fdd50446fe31a789751c6d18e457b36ce25c083cf41f7dd0cf67b8a7a413e"
+
+[update]
+[update.modrinth]
+mod-id = "Z9RMqaGu"
+version = "2UK8TZOl"

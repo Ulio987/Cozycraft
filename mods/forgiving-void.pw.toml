@@ -1,0 +1,13 @@
+name = "Forgiving Void"
+filename = "forgivingvoid-fabric-26.1.2-26.1.2.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/1vkzEZjE/versions/C7sCkOkS/forgivingvoid-fabric-26.1.2-26.1.2.2.jar"
+hash-format = "sha512"
+hash = "c00aeea8e0d0d4166ea54070b55430d1ec7fdc4569f051969663dcb5ced2a525468b62e6fb65769e71c163047c8edda9de3362a0b9901e91daac9fea906d45cc"
+
+[update]
+[update.modrinth]
+mod-id = "1vkzEZjE"
+version = "C7sCkOkS"

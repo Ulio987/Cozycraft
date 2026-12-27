@@ -1,0 +1,13 @@
+name = "Awesome 3D Mace"
+filename = "mace3d-fabric-mc26.1.2-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HFk2Vqdv/versions/lLAbxVf1/mace3d-fabric-mc26.1.2-1.2.1.jar"
+hash-format = "sha512"
+hash = "545339f21f4c1a9bf6640aa1a56329e389719d9d8c740f1cc55ed80c4caa70dec041e1a3315b377151afd8f6620d706e68580b3bf85254eced13d154e420861d"
+
+[update]
+[update.modrinth]
+mod-id = "HFk2Vqdv"
+version = "lLAbxVf1"

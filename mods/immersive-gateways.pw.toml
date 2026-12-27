@@ -1,0 +1,13 @@
+name = "Immersive Gateways"
+filename = "immersive_gateways-fabric-0.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3hZmBMYA/versions/va5wDEYz/immersive_gateways-fabric-0.0.8.jar"
+hash-format = "sha512"
+hash = "6a649be1679c8fc2c8e20d4ea93724659f3be94eee8dbdfb7fa49c3f0af1ca917abf8795b07898087c5020a5b92f10327f344b4a326cdcc4d0b5cf4bed1f2187"
+
+[update]
+[update.modrinth]
+mod-id = "3hZmBMYA"
+version = "va5wDEYz"

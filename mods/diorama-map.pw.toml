@@ -1,0 +1,13 @@
+name = "Diorama"
+filename = "diorama-0.15.1+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kwpTgbCk/versions/ZEyno72h/diorama-0.15.1%2B26.1.jar"
+hash-format = "sha512"
+hash = "88314650895a2e28d7ec2023ac48ae74b549701e36df6f3663dc9b590a3e7b0a56f86ecebe9009c568e397a3f7fa6fa178269fbb5e4120afde3ea5f997fc9ba5"
+
+[update]
+[update.modrinth]
+mod-id = "kwpTgbCk"
+version = "ZEyno72h"

@@ -1,0 +1,22 @@
+{
+  "title": "cozycraft.questlog.quest.main_culinary_pets.title",
+  "description": "cozycraft.questlog.quest.main_culinary_pets.desc",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "chapter": "main",
+  "sort_order": 6,
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "levels": false
+    }
+  ],
+  "right_panel_width": 100,
+  "translatable": true
+}

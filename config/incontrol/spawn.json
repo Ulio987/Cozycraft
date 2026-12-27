@@ -1,0 +1,11 @@
+[
+  {
+    "hostile": true,
+    "dimension": "minecraft:overworld",
+    "seesky": true,
+    "weather": "thunder",
+    "mintime": 0,
+    "maxtime": 12000,
+    "result": "deny"
+  }
+]

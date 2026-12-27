@@ -1,0 +1,13 @@
+name = "Harvest Sweep"
+filename = "harvestsweep-1.0.3-26.1.2-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "04c89eeb202fd2fdf7d27be7943742975fb2e955"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10032316
+project-id = 1844526

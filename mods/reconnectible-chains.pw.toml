@@ -1,0 +1,13 @@
+name = "Reconnectible Chains"
+filename = "connectiblechains-2.7.0+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/OaioFBLI/connectiblechains-2.7.0%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "bb7e859ab1181a98339f88ca88a3161a29d04d757e1efd43576338d5fe37843b20b1f0764d6f95ac30416da2f88ec16985ab88dab493ea2fdfeb819118952411"
+
+[update]
+[update.modrinth]
+mod-id = "5pzBXDS3"
+version = "OaioFBLI"

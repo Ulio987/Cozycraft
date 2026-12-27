@@ -1,0 +1,13 @@
+name = "ModListMemory"
+filename = "modlistmemory-fabric-1.102.1+26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/qap5C41G/versions/rmSI1w5a/modlistmemory-fabric-1.102.1%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "8740611e38423fb903e68e9ca583d6c914ca51850c871d5f82f8d2e302221f71897c573e5f9748711da4016a60a7b10b427a97267293e6460592074f805e8487"
+
+[update]
+[update.modrinth]
+mod-id = "qap5C41G"
+version = "rmSI1w5a"

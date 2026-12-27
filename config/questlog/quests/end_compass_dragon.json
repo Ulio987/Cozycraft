@@ -1,0 +1,34 @@
+{
+  "title": "cozycraft.questlog.quest.end_compass_dragon.title",
+  "description": "cozycraft.questlog.quest.end_compass_dragon.desc",
+  "icon": {
+    "item": "minecraft:dragon_head"
+  },
+  "chapter": "end_compass",
+  "sort_order": 4,
+  "completed_sound": "minecraft:ui.toast.challenge_complete",
+  "objectives": [
+    {
+      "type": "questlog:entity_kill",
+      "entity": "minecraft:ender_dragon",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:end_compass_compass",
+      "required_amount": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "name": "cozycraft.questlog.quest.end_compass_dragon.rew.0",
+      "item": "waystones:andesite_waystone",
+      "count": 5,
+      "translatable": true
+    }
+  ],
+  "translatable": true
+}

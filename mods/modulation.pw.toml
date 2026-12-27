@@ -1,0 +1,13 @@
+name = "Modulation"
+filename = "modulation-4.5.6+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ItRzabx0/versions/S73j03l1/modulation-4.5.6%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "69d62d826489730ef3da9d50b81f73017703660c238d31566f30267533a5e10cf2e1deaaf5fa41ad4b7b90e7b227e547c457f0bc7940eb45794a5baeb09576ca"
+
+[update]
+[update.modrinth]
+mod-id = "ItRzabx0"
+version = "S73j03l1"

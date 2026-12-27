@@ -1,0 +1,8 @@
+{
+  "ui": {
+    "showButton": true
+  },
+  "sync": {
+    "syncEnabled": true
+  }
+}

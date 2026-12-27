@@ -1,0 +1,13 @@
+name = "Profet's Timber"
+filename = "vanilla_timber-2.4.36-26.1.2-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ccd1ee50b124b7f6fd5ab9f6868eb8404c631da8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10109406
+project-id = 1709833

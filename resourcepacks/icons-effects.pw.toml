@@ -1,0 +1,13 @@
+name = "Icons - Effects"
+filename = "Icons - Effects v.1.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/unNvylAO/versions/LzQochL7/Icons%20-%20Effects%20v.1.2.zip"
+hash-format = "sha512"
+hash = "188df95624004039177a8855920d5a3a85e112a6c916d80f985e371613f55eb7f8316bcd4d4e5ff7a410864ae7475706882c37cf6195711920ad95f517225342"
+
+[update]
+[update.modrinth]
+mod-id = "unNvylAO"
+version = "LzQochL7"

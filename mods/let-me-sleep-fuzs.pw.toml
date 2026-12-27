@@ -1,0 +1,13 @@
+name = "Let Me Sleep"
+filename = "LetMeSleep-v26.1.0-mc26.1.x-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KK4HJa9m/versions/1o98YkuN/LetMeSleep-v26.1.0-mc26.1.x-Fabric.jar"
+hash-format = "sha512"
+hash = "9c6bf3c7b4fbb134ad5b05acac18b18e6484f26912f97b097a07279d4abbc95cee73e4c1cb59ec72db6f24ef19c3f477ef3031198b58b58c919bf312d9768ff5"
+
+[update]
+[update.modrinth]
+mod-id = "KK4HJa9m"
+version = "1o98YkuN"

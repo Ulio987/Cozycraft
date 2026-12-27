@@ -1,0 +1,13 @@
+name = "Mizuno Eating Animation"
+filename = "Mizuno Eating Animation 2.6.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/oWTgPt6N/versions/nZGSbo2D/Mizuno%20Eating%20Animation%202.6.zip"
+hash-format = "sha512"
+hash = "6e89b180459cdb1d616df2e14eedc3101720fc78c7fc9e3102f24e977397302fab40f13a1153735806090803fd31d3b3f99da5d34d5bdf9b2535364a7f824a21"
+
+[update]
+[update.modrinth]
+mod-id = "oWTgPt6N"
+version = "nZGSbo2D"

@@ -1,0 +1,13 @@
+name = "BiomeSpy"
+filename = "biomespy-fabric-26.1-1.3.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/OieZFwRr/versions/W0OQiaMC/biomespy-fabric-26.1-1.3.2.jar"
+hash-format = "sha512"
+hash = "65695c172d066349f156ad9dd86a5e63bf74abdca01c05cfc7cce3f7f025f21dfa5aeb7003a06dc9e3761920a8a9a75634febb28b662c0b4c06052ff9c71ecfa"
+
+[update]
+[update.modrinth]
+mod-id = "OieZFwRr"
+version = "W0OQiaMC"

@@ -1,0 +1,13 @@
+name = "Midnight Thoughts"
+filename = "midnightthoughts-1.6.5+fabric.26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rZVE31wM/versions/NapiHS6b/midnightthoughts-1.6.5%2Bfabric.26.1.2.jar"
+hash-format = "sha512"
+hash = "cfb0b05d7896d001f26bef8ba37e8d9047d86d92d12cb86b0a0ed5288c2af63aff7c707ab85018ab5154840e708a2eb471197a23f724c686e075ba97bfa39bbc"
+
+[update]
+[update.modrinth]
+mod-id = "rZVE31wM"
+version = "NapiHS6b"

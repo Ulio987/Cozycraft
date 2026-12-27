@@ -1,0 +1,13 @@
+name = "Civillis"
+filename = "civillis-fabric-2.0.1-release+mc26.1-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Dx2SPPEi/versions/rTSg64t5/civillis-fabric-2.0.1-release%2Bmc26.1-26.1.2.jar"
+hash-format = "sha512"
+hash = "f6880cc2fbfc02e71bdc74b1bd50c788a1837b9c99d7127d1ec6825efe760f371c7126738306dc4392bbe74a45d1428b59a5d48080a3febd461d885a421f263e"
+
+[update]
+[update.modrinth]
+mod-id = "Dx2SPPEi"
+version = "rTSg64t5"

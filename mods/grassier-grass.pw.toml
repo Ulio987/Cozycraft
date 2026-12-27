@@ -1,0 +1,13 @@
+name = "Grassier Grass"
+filename = "grassiergrass-fabric-1.4.5+mc26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3jCB9cn2/versions/eCNXf64T/grassiergrass-fabric-1.4.5%2Bmc26.1.2.jar"
+hash-format = "sha512"
+hash = "618f397d37d87f6b5d20db8720dbb0c00fb345b37f6559e95b1dac14a6ea12d81d49e8a2a9f8049724425f486845170cf4559bd8d3dff2b9488bc8f7c9dee9f8"
+
+[update]
+[update.modrinth]
+mod-id = "3jCB9cn2"
+version = "eCNXf64T"

@@ -1,0 +1,13 @@
+{
+  "config_version": 2,
+  "fluid_ambient": {},
+  "general": {},
+  "entity": {
+    "item_frame_interaction_enabled": false
+  },
+  "block_interactions": {
+    "block_max_on_place": 0,
+    "block_max_on_break": 3
+  },
+  "item_interactions": {}
+}

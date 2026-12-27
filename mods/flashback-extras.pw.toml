@@ -1,0 +1,13 @@
+name = "Flashback Extras"
+filename = "flashback-extras-1.1.0-MC26.1.x.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SEEukT7F/versions/FZoA2T8E/flashback-extras-1.1.0-MC26.1.x.jar"
+hash-format = "sha512"
+hash = "e45ec3cddd699b41464961e926a06749c96e2217e2eedfe5dbac76ea55a64b895f947a79c46f0f5c9e3b670e7edeada39fe18946d72a94814cb7473426531f73"
+
+[update]
+[update.modrinth]
+mod-id = "SEEukT7F"
+version = "FZoA2T8E"

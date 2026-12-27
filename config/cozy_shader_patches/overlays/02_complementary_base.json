@@ -1,0 +1,47 @@
+{
+  "matchAny": ["complementary"],
+  "excludeAny": ["euphoria"],
+  "file": "block.properties",
+  "skipIfPresentAnywhere": true,
+  "appendTokens": {
+    "block.10005": [
+      "%rusticdelight:swayable",
+      "rusticdelight:bell_peppers",
+      "rusticdelight:pale_bell_peppers",
+      "rusticdelight:dark_bell_peppers",
+      "rusticdelight:coffee",
+      "rusticdelight:cotton",
+      "rusticdelight:wild_bell_peppers",
+      "rusticdelight:wild_pale_bell_peppers",
+      "rusticdelight:wild_dark_bell_peppers",
+      "rusticdelight:wild_coffee",
+      "rusticdelight:wild_cotton"
+    ],
+    "block.10009": [
+      "biomesoplenty:bramble_leaves",
+      "biomesoplenty:cypress_leaves",
+      "biomesoplenty:dead_leaves",
+      "biomesoplenty:empyreal_leaves",
+      "biomesoplenty:fir_leaves",
+      "biomesoplenty:flowering_oak_leaves",
+      "biomesoplenty:hellbark_leaves",
+      "biomesoplenty:jacaranda_leaves",
+      "biomesoplenty:magic_leaves",
+      "biomesoplenty:mahogany_leaves",
+      "biomesoplenty:null_leaves",
+      "biomesoplenty:orange_maple_leaves",
+      "biomesoplenty:origin_oak_leaves",
+      "biomesoplenty:palm_leaves",
+      "biomesoplenty:pine_leaves",
+      "biomesoplenty:red_maple_leaves",
+      "biomesoplenty:redwood_leaves",
+      "biomesoplenty:snowblossom_leaves",
+      "biomesoplenty:umbran_leaves",
+      "biomesoplenty:willow_leaves",
+      "biomesoplenty:yellow_maple_leaves"
+    ],
+    "block.10881": [
+      "biomesoplenty:toadstool"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+name = "EnhancedVisuals"
+filename = "EnhancedVisuals_FABRIC_v1.8.29_mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KjL0jE2w/versions/meJoKC9o/EnhancedVisuals_FABRIC_v1.8.29_mc26.1.2.jar"
+hash-format = "sha512"
+hash = "e783e5b440e0ccac51ce0ab6791562fb29c4c051efe6d74054e685cb98fd4352b776ee4ee65a36b6fb09d8c5124c2c77f95f3ee4ae0152ec4ae1ea06f7af72f7"
+
+[update]
+[update.modrinth]
+mod-id = "KjL0jE2w"
+version = "meJoKC9o"

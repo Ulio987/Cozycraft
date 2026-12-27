@@ -1,0 +1,13 @@
+name = "Companion 🐕"
+filename = "Companion-mc26.1-Fabric-26.0.9.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/4w0EzGRW/versions/8e28bTjP/Companion-mc26.1-Fabric-26.0.9.jar"
+hash-format = "sha512"
+hash = "c01a50e6fbacd366afd293f7b5c08caf1ddd085e8d3ffe9566e4a6de8b154a6818962bce0ff8828506e5b728b1ca69b5d7e1b654f1f303267596b331179624e7"
+
+[update]
+[update.modrinth]
+mod-id = "4w0EzGRW"
+version = "8e28bTjP"

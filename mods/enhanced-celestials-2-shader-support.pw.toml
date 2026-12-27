@@ -1,0 +1,13 @@
+name = "Enhanced Celestials 2: Shader Support"
+filename = "Enhanced-Celestials-2-Shaders-Fabric-26.1.2-3.0.0.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6cEnKtmZ/versions/2Wy5UhHz/Enhanced-Celestials-2-Shaders-Fabric-26.1.2-3.0.0.5.jar"
+hash-format = "sha512"
+hash = "1a16416f69298616bf3f164aaddb858bceb34f09bf811282fa18990175fda36a8fca1c19d0a7abcbbed0faba35475e6a85860bd2eee3c3319e6ba194959b7a3a"
+
+[update]
+[update.modrinth]
+mod-id = "6cEnKtmZ"
+version = "2Wy5UhHz"

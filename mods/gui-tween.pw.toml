@@ -1,0 +1,13 @@
+name = "GUI Tween"
+filename = "guitween-3.4.2-26.1+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6aRXFBGk/versions/dCdH5zia/guitween-3.4.2-26.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "e508223fb3ca5fb7bb5bf564eb7add52565cc08af4f0c0347e9815275c4c63cb6bbf6ee0f8e9f52009f7698ac7fa01691011517f9709b8050c6ded24ae55e7fc"
+
+[update]
+[update.modrinth]
+mod-id = "6aRXFBGk"
+version = "dCdH5zia"

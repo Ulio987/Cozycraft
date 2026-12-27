@@ -1,0 +1,13 @@
+name = "Structurify - Structure Control"
+filename = "structurify-fabric-2.0.43+mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yz7AM2zx/versions/sz8DTmdl/structurify-fabric-2.0.43%2Bmc26.1.2.jar"
+hash-format = "sha512"
+hash = "f5910428b1d7d85e2a775452e8569bb14c3914fee5edcc5cbc913578b1dcbb9f8da6a85bade8dde78523c775dd27aea817b691ffcc63b9024d4dc6cf1a00f70e"
+
+[update]
+[update.modrinth]
+mod-id = "yz7AM2zx"
+version = "sz8DTmdl"

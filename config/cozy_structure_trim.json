@@ -1,0 +1,24 @@
+{
+  "_comment": "Whitelist of allowed structures when official unmodified Structory, Structory: Towers, and Immersive Structures (imst) are installed. Non-whitelisted structures are filtered out of StructureSets cleanly at runtime.",
+  "enabled": true,
+  "whitelistByNamespace": {
+    "structory": [
+      "structory:boat",
+      "structory:jungle_ruin",
+      "structory:swamp_ruin"
+    ],
+    "structory_towers": [
+      "structory_towers:lighthouse",
+      "structory_towers:small_firetower",
+      "structory_towers:end/end_tower"
+    ],
+    "imst": [
+      "imst:airship",
+      "imst:balloon",
+      "imst:cactus_farm",
+      "imst:lumberjack/birch_hut",
+      "imst:lumberjack/dark_oak_hut",
+      "imst:lumberjack/oak_hut"
+    ]
+  }
+}

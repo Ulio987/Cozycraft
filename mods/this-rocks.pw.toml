@@ -1,0 +1,13 @@
+name = "This Rocks!"
+filename = "rocks-fabric-1.10.0+26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sb5ypgDP/versions/89IWAX4o/rocks-fabric-1.10.0%2B26.1.jar"
+hash-format = "sha512"
+hash = "f024f3d9cf6187d6464428241119330758af53841977370ac392fabcede76dcbcf048d55d9e924ef013fd0a6371c79beb50ae666478430682971ad0142e9dad5"
+
+[update]
+[update.modrinth]
+mod-id = "Sb5ypgDP"
+version = "89IWAX4o"

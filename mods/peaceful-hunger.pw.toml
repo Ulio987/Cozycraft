@@ -1,0 +1,13 @@
+name = "Peaceful Hunger | UPDATED"
+filename = "peaceful_hunger-fabric-26.1.2-2.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NGEcCZ3C/versions/MeIQQu9R/peaceful_hunger-fabric-26.1.2-2.2.2.jar"
+hash-format = "sha512"
+hash = "4df0a69f7051aec9d44ce9d5f5e4712c56628882681c1ae5b92d16c71d7156d34c7e5824f01b467a448be30a568916e55f30cacf5e38542b21611cc974b154df"
+
+[update]
+[update.modrinth]
+mod-id = "NGEcCZ3C"
+version = "MeIQQu9R"

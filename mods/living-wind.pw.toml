@@ -1,0 +1,13 @@
+name = "Living Wind"
+filename = "LivingWind-Fabric-26.1.x-v1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gP8Rl27v/versions/f0vTjRJv/LivingWind-Fabric-26.1.x-v1.5.1.jar"
+hash-format = "sha512"
+hash = "8618756be6a74f534dbb649bcb108236aea2d8f0bf5884558340d2c35ec6c14595436475378985a782ea22d9722b53741c0ceda6f27764a2bfedc0bc370f329f"
+
+[update]
+[update.modrinth]
+mod-id = "gP8Rl27v"
+version = "f0vTjRJv"

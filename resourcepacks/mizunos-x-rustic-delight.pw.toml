@@ -1,0 +1,13 @@
+name = "Mizuno's x Rustic Delight"
+filename = "Mizuno's x Rustic Delight 1.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jQnXlbq5/versions/bT20nNVC/Mizuno%27s%20x%20Rustic%20Delight%201.2.zip"
+hash-format = "sha512"
+hash = "b1d4ffe38f447fcc3d9ec0f319fbd3992f9eaf3260154777c4adae5e997dd6fe7b182a04997e3be983d8af9823eefaa7743b1f53397d7c76ab4beaab5bd95283"
+
+[update]
+[update.modrinth]
+mod-id = "jQnXlbq5"
+version = "bT20nNVC"

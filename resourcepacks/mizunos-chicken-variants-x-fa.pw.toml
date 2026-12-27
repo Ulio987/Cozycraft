@@ -1,0 +1,13 @@
+name = "Mizuno's Chicken Variants x FA"
+filename = "Mizuno's Chicken Variant x FA 1.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/izuJwVO9/versions/3KUt0Yg5/Mizuno%27s%20Chicken%20Variant%20x%20FA%201.4.zip"
+hash-format = "sha512"
+hash = "5f163f7790f30e27e15f9806fe655012954009f328468714288641e7f93d664df6e2d31af5ffd9b5e0e0b526afcaff185e4ad9f10eef984fd966d4384d8d1d62"
+
+[update]
+[update.modrinth]
+mod-id = "izuJwVO9"
+version = "3KUt0Yg5"

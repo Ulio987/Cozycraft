@@ -1,0 +1,13 @@
+name = "Flash"
+filename = "flash-2.1.2-fabric.26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Zmu8jXWA/versions/Tp6D6UxE/flash-2.1.2-fabric.26.1.2.jar"
+hash-format = "sha512"
+hash = "ca33f2806f732a746e76cb0e9884fb48d84ba4941e8314c8e732446ec9dedceaf74ef1e6cd7002be2174f0f43ce5a324be9c98d92fe2b6472b942ae63d72a9f8"
+
+[update]
+[update.modrinth]
+mod-id = "Zmu8jXWA"
+version = "Tp6D6UxE"

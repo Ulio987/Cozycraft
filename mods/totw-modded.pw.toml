@@ -1,0 +1,13 @@
+name = "Towers of the Wild Modded"
+filename = "totw_modded-fabric-26.1.2-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/54eqfZSC/versions/OqOf0xJG/totw_modded-fabric-26.1.2-1.1.0.jar"
+hash-format = "sha512"
+hash = "589f54241f67c32d30ad5c335d3729db077bf30497e13b5ef35a49f4738f6c0ed5dfabf326e0eb7378d0063b8d98bf90e24d6dc620375c1031b3ddc5da008274"
+
+[update]
+[update.modrinth]
+mod-id = "54eqfZSC"
+version = "OqOf0xJG"

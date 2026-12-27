@@ -1,0 +1,11 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> StartInv -> Config",
+	"Enable StartInv": {
+		"//": "Whether StartInv is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"timeSeconds": {
+		"//": "Time of Invulnerability in Seconds (0 = disabled)",
+		"value": 15
+	}
+}

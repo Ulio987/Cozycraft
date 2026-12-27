@@ -1,0 +1,239 @@
+{
+  "locked": true,
+  "name": "Cozycraft",
+  "description": "整合包默认顺序。按 Ctrl+T 检测本地文件并恢复。",
+  "inactive": false,
+  "overrides": {
+    "pfm-asset-resources": {
+      "hidden": true
+    },
+    "holdmyitems:pack_test": {
+      "hidden": true
+    },
+    "pulse-trims-runtime": {
+      "hidden": true
+    },
+    "generated/fragmentum_layer": {
+      "hidden": true
+    },
+    "continuity:glass_pane_culling_fix": {
+      "hidden": true
+    },
+    "moonlight:merged_pack": {
+      "hidden": true
+    },
+    "cozy_pethome_patch:lang_overrides": {
+      "hidden": true
+    },
+    "serilum_mod_translations": {
+      "hidden": true
+    },
+    "file/ji-afk-cinematic-local": {
+      "hidden": true
+    },
+    "file/ImmersiveOverlays-Terralith&Incendium&Nullscape.zip": {
+      "hidden": true
+    },
+    "file/Cozycraft Chinese Translation Pacther.zip": {
+      "hidden": true
+    },
+    "file/waystones_26.2.zip": {
+      "hidden": true
+    },
+    "eclipticseasons_bundles:es_x_terralith": {
+      "hidden": true
+    },
+    "file/EvenBetterEnchants_v3_1.21.5+.zip": {
+      "hidden": true
+    },
+    "file/LowOnFire v26.2§8.zip": {
+      "hidden": true
+    },
+    "file/§6§lCC Click Sound §e§l26.1+.zip": {
+      "hidden": true
+    },
+    "file/Cozycraft UI Click Split.zip": {
+      "hidden": true
+    },
+    "file/Icons - Enchantments v.1.2.zip": {
+      "hidden": true
+    },
+    "file/Icons - Effects v.1.2.zip": {
+      "hidden": true
+    },
+    "file/Modern Mizunos v0.5.2.zip": {
+      "hidden": true
+    },
+    "file/Mizuno Chef's Delight.zip": {
+      "hidden": true
+    },
+    "file/Tinker_1.21.11-1.0.zip": {
+      "hidden": true
+    },
+    "file/Mizunos Tweaks.zip": {
+      "hidden": true
+    },
+    "file/Mizuno's x Comforts 1.1.zip": {
+      "hidden": true
+    },
+    "file/Modded Mizuno -  Supplementaries.zip": {
+      "hidden": true
+    },
+    "file/Mizuno's x Farmer's Delight 1.5.zip": {
+      "hidden": true
+    },
+    "file/Mizuno's x Rustic Delight 1.2.zip": {
+      "hidden": true
+    },
+    "file/Mizuno's x Display Delight.zip": {
+      "hidden": true
+    },
+    "file/Mizuno Eating Animation 2.6.zip": {
+      "hidden": true
+    },
+    "file/Waystones 26.2 - Mizuno.zip": {
+      "hidden": true
+    },
+    "file/Mizuno's x Brewin' And Chewin'.zip": {
+      "hidden": true
+    },
+    "file/appleskin for mizunos.zip": {
+      "hidden": true
+    },
+    "file/Simple Boss Bars.zip": {
+      "hidden": true
+    },
+    "file/Cozycraft Xaero Icon Patcher.zip": {
+      "hidden": true
+    },
+    "file/mod-descriptions-v12.0.zip": {
+      "hidden": true
+    },
+    "file/S33R Mizunos Tweaks.zip": {
+      "hidden": true
+    },
+    "continuity:default": {
+      "hidden": true
+    },
+    "controlify:legacy_console": {
+      "hidden": true
+    },
+    "cursors_extended:default": {
+      "hidden": true
+    },
+    "cursors_extended:default_auto": {
+      "hidden": true
+    },
+    "cursors_extended:legacy": {
+      "hidden": true
+    },
+    "eclipticseasons:legacy_snowy_block": {
+      "hidden": true
+    },
+    "eclipticseasons:snowy_sodium_stairs": {
+      "hidden": true
+    },
+    "elytratrails:allaytrails": {
+      "hidden": true
+    },
+    "elytratrails:arrowtrails": {
+      "hidden": true
+    },
+    "high_contrast": {
+      "hidden": true
+    },
+    "programmer_art": {
+      "hidden": true
+    },
+    "rprenames:default_dark_mode": {
+      "hidden": true
+    },
+    "rprenames:high_contrasted": {
+      "hidden": true
+    },
+    "rprenames:vanillish": {
+      "hidden": true
+    },
+    "subtle_effects:biome_color_water_particles": {
+      "hidden": true
+    },
+    "supplementaries:darker_ropes": {
+      "hidden": true
+    },
+    "terrain_slabs:better_grass_slabs": {
+      "hidden": true
+    },
+    "file/simple-3d-chain.zip": {
+      "hidden": true
+    },
+    "file/ACWW_songpack_1.1.zip": {
+      "hidden": true
+    }
+  },
+  "packIds": [
+    "file/mod-descriptions-v12.0.zip",
+    "file/Cozycraft Patcher.zip",
+    "file/Cozycraft Xaero Icon Patcher.zip",
+    "file/[PatPat] Meow-Meow.zip",
+    "file/simple-3d-chain.zip",
+    "file/Gentler Weather Sounds 2.3.0.zip",
+    "file/GuardSounds.zip",
+    "file/§aParticles Updated 26.2 §8(0.7) by zdkrr.zip",
+    "file/Mini Cursors Light V1.0-1.21.11.zip",
+    "file/§2Cute Happy Ghast.zip",
+    "file/Cozycraft Mizuno's Light Mode Extended.zip",
+    "file/Mizuno 3D Cave Vines.zip",
+    "file/Simple Boss Bars.zip",
+    "file/appleskin for mizunos.zip",
+    "file/Mizuno's x Brewin' And Chewin'.zip",
+    "cozy_resource_compat:s33r_normal_terracotta",
+    "cozy_resource_compat:s33r_core_tweaks",
+    "file/Mizuno's Connected Glass 1.6.zip",
+    "file/Mizuno Connected Texture 2.8.zip",
+    "file/Waystones 26.2 - Mizuno.zip",
+    "file/Mizuno's Better Crops 1.2.zip",
+    "file/Mizuno Eating Animation 2.6.zip",
+    "file/Mizuno's x Display Delight.zip",
+    "file/Mizuno's x Rustic Delight 1.2.zip",
+    "file/Mizuno's x Farmer's Delight 1.5.zip",
+    "file/Modded Mizuno -  Supplementaries.zip",
+    "file/Mizuno's x Comforts 1.1.zip",
+    "file/Mizunos Tweaks.zip",
+    "file/Tinker_1.21.11-1.0.zip",
+    "file/Mizuno Chef's Delight.zip",
+    "file/-Fresh Supplemetaries.zip",
+    "file/Mizuno-Animal-Guards-1.0.0-26.1.2.zip",
+    "file/Mizuno-x-Fresh-Animations-5.3-26.1.zip",
+    "file/FA+Player_Expressions-v1.2.zip",
+    "file/FA+Player-v1.1.zip",
+    "file/FreshAnimations_v1.11.2_26.1.zip",
+    "file/Modern Mizunos v0.5.2.zip",
+    "file/Melodys Cute Witches 1.0.2_26.1.zip",
+    "file/hananacraft-v1-3-4.zip",
+    "file/heritage-cit-v1-2.zip",
+    "file/Moondrop CIT v.1.0.2 [zip file fix].zip",
+    "file/Marcraft_CIT_v1.0.zip",
+    "file/Mizunos 16 Craft CIT.zip",
+    "file/Mizunos 16 Craft JE_1.20.4-1.0_230105.zip",
+    "file/Icons - Effects v.1.2.zip",
+    "file/Icons - Enchantments v.1.2.zip",
+    "file/Cozycraft UI Click Split.zip",
+    "file/§6§lCC Click Sound §e§l26.1+.zip",
+    "file/LowOnFire v26.2§8.zip",
+    "file/EvenBetterEnchants_v3_1.21.5+.zip",
+    "eclipticseasons_bundles:es_x_terralith",
+    "file/waystones_26.2.zip",
+    "file/Cozycraft Chinese Translation Pacther.zip",
+    "file/ImmersiveOverlays-Terralith&Incendium&Nullscape.zip",
+    "file/ji-afk-cinematic-local",
+    "serilum_mod_translations",
+    "cozy_pethome_patch:lang_overrides",
+    "moonlight:merged_pack",
+    "continuity:glass_pane_culling_fix",
+    "generated/fragmentum_layer",
+    "pulse-trims-runtime",
+    "holdmyitems:pack_test",
+    "pfm-asset-resources",
+    "vanilla"
+  ]
+}

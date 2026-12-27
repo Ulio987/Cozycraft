@@ -1,0 +1,111 @@
+// Mech Trowel settings. The lines starting with // are descriptions; the mod rewrites them.
+{
+  // Palettes, gradients, the block preview and blocks the trowel never places
+  "general": {
+    // How many palettes a trowel can hold. The palette screen shows 7 per row, so the value is rounded to a multiple of 7
+    // Range: 7 to 70. Default: 28
+    "maxPalettes": 28,
+
+    // Allow gradients (blending between palettes over a distance). When off, the gradient button is hidden and trowels with a gradient place from their palette instead
+    // true or false. Default: true
+    "gradientEnabled": true,
+
+    // Blocks the trowel never places, in any mode. Block IDs like "minecraft:tnt" and block tags like "#minecraft:shulker_boxes". Beds, doors and other blocks that take up two spaces are never placed anyway
+    // Default: []
+    "neverPlace": [],
+
+    // Block preview: a see-through copy of the blocks the next click will place. When on, every trowel has a Block Preview toggle in the radial menu, and the preview's two keys appear in Controls after a restart. Each player sets this in their own config
+    // true or false. Default: false
+    "blockPreviewEnabled": false
+  },
+
+  // Whether the trowel wears out, and how fast
+  "durability": {
+    // Durability of the Mech Trowel. 0 means it never wears out
+    // Range: 0 to 10000. Default: 0
+    "trowelDurability": 0,
+
+    // Durability used for each block placed in Quick or Palette mode. Only matters when trowelDurability is above 0
+    // Range: 1 to 100. Default: 1
+    "durabilityPerBlock": 1,
+
+    // Durability used for one Wand mode click, however many blocks it places. Only matters when trowelDurability is above 0
+    // Range: 1 to 100. Default: 8
+    "durabilityPerWandAction": 8
+  },
+
+  // Wand mode: placing many connected blocks with one click
+  "wand": {
+    // Who gets Wand mode. UPGRADE: trowels upgraded with the Wand Template. FREE: every trowel, and the Wand Template cannot be crafted. OFF: nobody
+    // Allowed: "UPGRADE", "FREE" or "OFF". Default: "UPGRADE"
+    "wandMode": "UPGRADE",
+
+    // Most blocks one Wand mode click can place
+    // Range: 1 to 512. Default: 81
+    "wandMaxBlocks": 81,
+
+    // How far from the clicked block Wand mode reaches, in blocks
+    // Range: 2 to 256. Default: 31
+    "wandMaxRange": 31,
+
+    // How many Wand mode clicks each player can undo. 0 turns undo off
+    // Range: 0 to 20. Default: 3
+    "undoHistorySize": 3
+  },
+
+  // Replace mode: swapping blocks that are already there
+  "replace": {
+    // Allow Replace mode. When off, its buttons and key do nothing and are hidden
+    // true or false. Default: true
+    "replaceModeEnabled": true,
+
+    // Replaced blocks come back as if mined with Silk Touch: glass stays glass, stone stays stone. Turn off for normal drops
+    // true or false. Default: true
+    "replaceSilkTouch": true,
+
+    // Blocks Replace mode leaves alone. Block IDs like "minecraft:bedrock" and block tags like "#minecraft:wither_immune"
+    // Default: ["minecraft:bedrock","minecraft:end_portal","minecraft:command_block","minecraft:barrier","#minecraft:wither_immune"]
+    "neverReplace": [
+      "minecraft:bedrock",
+      "minecraft:end_portal",
+      "minecraft:command_block",
+      "minecraft:barrier",
+      "#minecraft:wither_immune"
+    ]
+  },
+
+  // Upgrade templates. A disabled upgrade cannot be crafted or applied, and trowels that already have it stop using it until it is enabled again
+  "upgrades": {
+    // Wand Capacity Template: raises the number of blocks one Wand mode click can place
+    // true or false. Default: true
+    "wandCapacityUpgradeEnabled": true,
+
+    // Most blocks one Wand mode click can place with the capacity upgrade. The upgrade never lowers the limit: a higher wandMaxBlocks wins
+    // Range: 1 to 512. Default: 225
+    "wandCapacityUpgradeBlocks": 225,
+
+    // Reach Template: lets the trowel place blocks from further away
+    // true or false. Default: true
+    "reachUpgradeEnabled": true,
+
+    // Extra reach from the reach upgrade, in blocks
+    // Range: 0.0 to 16.0. Default: 4.0
+    "reachUpgradeBonus": 4.0,
+
+    // Variant Conversion Template: places Chipped and Rechiseled variants from their base block
+    // true or false. Default: true
+    "variantConversionUpgradeEnabled": true,
+
+    // Ender Chest Template: takes blocks from your ender chest, from any distance and dimension
+    // true or false. Default: true
+    "enderChestUpgradeEnabled": true,
+
+    // ME Storage Template: takes blocks from an Applied Energistics 2 network. Needs AE2
+    // true or false. Default: true
+    "ae2UpgradeEnabled": true,
+
+    // RS Template: takes blocks from a Refined Storage network. Needs Refined Storage
+    // true or false. Default: true
+    "refinedStorageUpgradeEnabled": true
+  }
+}

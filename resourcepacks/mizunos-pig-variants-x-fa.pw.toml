@@ -1,0 +1,13 @@
+name = "Mizuno's Pig Variants x FA"
+filename = "Mizuno-s-Pig-Variant-x-FA-3.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vjw6C0IS/versions/3SkQur2G/Mizuno%27s%20Pig%20Variant%20x%20FA%203.3.zip"
+hash-format = "sha512"
+hash = "05e35dc7295cee1c21ac2c14f127e31a4576143df58693f1b64e62dae857bca490a6636d106414ad7dbb7ce5c36f973fd0cdf01a0045c2491b431c8a98a00472"
+
+[update]
+[update.modrinth]
+mod-id = "Vjw6C0IS"
+version = "3SkQur2G"

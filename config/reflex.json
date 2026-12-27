@@ -1,0 +1,10 @@
+{
+  "reflexEnabled": false,
+  "latencyBackendMode": "AUTO",
+  "lowLatencyBoost": false,
+  "syncNativeFpsLimit": true,
+  "showLatencyMetrics": false,
+  "timelineDiagram": false,
+  "enableDiagnosticLogging": false,
+  "manualSleepOffsetMs": 0.0
+}

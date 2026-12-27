@@ -1,0 +1,13 @@
+name = "Bunnycat's Mizunos Tweaks"
+filename = "Mizunos Tweaks.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/V6Dh14If/versions/ht7dPfpc/Mizunos%20Tweaks.zip"
+hash-format = "sha512"
+hash = "f6372c271811044c8082c097b94d826234775a61d8bcafdf2eb7b126757e865e4542bb4557ccef9e9eaa87a9edb30de90582ece73a7e9d358cf81d4e3ba97829"
+
+[update]
+[update.modrinth]
+mod-id = "V6Dh14If"
+version = "ht7dPfpc"

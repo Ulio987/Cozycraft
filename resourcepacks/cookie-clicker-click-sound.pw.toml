@@ -1,0 +1,13 @@
+name = "Cookie Clicker Click Sound"
+filename = "§6§lCC Click Sound §e§l26.1+.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZNz968wz/versions/vYROATYq/%C2%A76%C2%A7lCC%20Click%20Sound%20%C2%A7e%C2%A7l26.1%2B.zip"
+hash-format = "sha512"
+hash = "d93c068f4cfa5200934ae1071bce301bc6d968209a0a190c237bf3fc3f8a50d2ba4131223328a91d456522e09e6e3f3fc71eb0235cb615af099202bf5f0fef4f"
+
+[update]
+[update.modrinth]
+mod-id = "ZNz968wz"
+version = "vYROATYq"

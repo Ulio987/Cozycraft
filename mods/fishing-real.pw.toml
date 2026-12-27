@@ -1,0 +1,13 @@
+name = "Fishing Real"
+filename = "fishingreal-fabric-26.1.2-1.10.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MIdaKqt7/versions/cYUud3J9/fishingreal-fabric-26.1.2-1.10.0.jar"
+hash-format = "sha512"
+hash = "41a24c7136b242cc6cf34cf6a9efc59f0b4e65e83e5d6a3fe99725aad1ad056c0659cccf0e12ea8e9849fd9c89c7b4aa2585a1ae178bd006e2af0dc837f1fc2f"
+
+[update]
+[update.modrinth]
+mod-id = "MIdaKqt7"
+version = "cYUud3J9"

@@ -1,0 +1,13 @@
+name = "Moonlight Lib"
+filename = "moonlight-26.1.2-4.4.7-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/BdcxYFB7/moonlight-26.1.2-4.4.7-fabric.jar"
+hash-format = "sha512"
+hash = "5a65bc8cfc036d1eea53c74e26b6ef4c6e13be114cb12ce0fb3a2c1a3f9c4771c1e4ba09c06f846c0ec854a60bee7e16cac6c2d0f9581ce59503f303ce70b32e"
+
+[update]
+[update.modrinth]
+mod-id = "twkfQtEc"
+version = "BdcxYFB7"

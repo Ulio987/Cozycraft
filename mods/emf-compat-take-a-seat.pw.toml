@@ -1,0 +1,13 @@
+name = "EMF Compat: Take a Seat"
+filename = "emf_compat_takeaseat_fabric_26.1.2_2.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/npIU8sEo/versions/ovXdskLa/emf_compat_takeaseat_fabric_26.1.2_2.0.1.jar"
+hash-format = "sha512"
+hash = "0211043cd054b545862d5d5fb2263dcfe778c1f6fe482c6852048faefd0386090d97be15094f2f0cff9538660de36c6e4e5eaeb93c06ebc05ffc50d720f53029"
+
+[update]
+[update.modrinth]
+mod-id = "npIU8sEo"
+version = "ovXdskLa"

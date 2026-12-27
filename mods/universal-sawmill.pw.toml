@@ -1,0 +1,13 @@
+name = "Sawmill"
+filename = "sawmill-26.1.2-1.9.4-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WRaRZdTd/versions/gRPcqynG/sawmill-26.1.2-1.9.4-fabric.jar"
+hash-format = "sha512"
+hash = "2c60b2fb6d67331d54bdbe9aedc38546ff8450ef00d11ea5b58ff5f52bcf6270ea22d2d3734690d5b6232a755074c23ed33c8d308bb5340cef8566cbba803784"
+
+[update]
+[update.modrinth]
+mod-id = "WRaRZdTd"
+version = "gRPcqynG"

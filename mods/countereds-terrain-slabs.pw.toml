@@ -1,0 +1,13 @@
+name = "Countered's Terrain Slabs"
+filename = "Terrain Slabs v3.3.3b-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SJu6sklj/versions/76btxvkS/Terrain%20Slabs%20v3.3.3b-26.1.2.jar"
+hash-format = "sha512"
+hash = "c1be2addb4c2dcca683bd46ef6b9bbdb4725b0ad3bb75bb43d5825c242ae2dac34fb84537fbb7c717f71c52f7ec8ec2ae37d6411c1335e6e63d651c87404d5fe"
+
+[update]
+[update.modrinth]
+mod-id = "SJu6sklj"
+version = "76btxvkS"

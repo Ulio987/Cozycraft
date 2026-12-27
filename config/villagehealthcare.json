@@ -1,0 +1,13 @@
+{
+  "toggleClericHealing": true,
+  "toggleClericSelfHealing": true,
+  "clericDetectionRadius": 64.0,
+  "clericHealThreshold": 0.7,
+  "clericUrgentHealthThreshold": 0.4,
+  "clericHealAmount": 4.0,
+  "toggleBlacksmithHealing": true,
+  "blacksmithDetectionRadius": 64.0,
+  "blacksmithHealThreshold": 0.7,
+  "blacksmithUrgentHealthThreshold": 0.4,
+  "blacksmithHealAmount": 6.0
+}

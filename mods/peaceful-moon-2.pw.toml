@@ -1,0 +1,13 @@
+name = "Peaceful Moon 2"
+filename = "PeacefulMoon2-26.1.2-Neoforge-Fabric-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "26276757ab444dcea15ef579981a8740d93a781b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9233302
+project-id = 1631686

@@ -1,0 +1,13 @@
+name = "Cozycraft"
+author = "Ulio987"
+version = "26.1.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "00ce51bbe26bc9c9797cfd0f08a5f44aac1595d2da455034b88e026d07c2c635"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.1.2"

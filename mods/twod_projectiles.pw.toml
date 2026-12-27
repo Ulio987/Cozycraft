@@ -1,0 +1,13 @@
+name = "2D Projectiles ➵"
+filename = "twod_projectiles-fabric-26.1-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/W2K5WNdH/versions/aGoy4pak/twod_projectiles-fabric-26.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "56ec64a5bf3384abe1838f646ddb2f88665d18a8d296426c268a62c5f5eb448d276d47404b22b63a7316d36e6416194eb8b47be20278ab590118f0315c55ed35"
+
+[update]
+[update.modrinth]
+mod-id = "W2K5WNdH"
+version = "aGoy4pak"

@@ -1,0 +1,13 @@
+name = "Mizuno's Better Crops"
+filename = "Mizuno's Better Crops 1.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hAUAjkzE/versions/GQjcikIZ/Mizuno%27s%20Better%20Crops%201.2.zip"
+hash-format = "sha512"
+hash = "ceaf760249f2b919f12a9f128ab06ed31bd1465e203b505509c53475c671434c18f3af94284868abcd6a4f095f9cabccbc5b5324d8fb40160209f51e428bd0ce"
+
+[update]
+[update.modrinth]
+mod-id = "hAUAjkzE"
+version = "GQjcikIZ"

@@ -1,0 +1,13 @@
+name = "Button Fix"
+filename = "buttonfix-fabric-1.2.0+26.1-26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lCEmlD3q/versions/C1TSFFaK/buttonfix-fabric-1.2.0%2B26.1-26.3.jar"
+hash-format = "sha512"
+hash = "656347d6573f1674152d3f6b7d8c721fe1557d747e86fc52a930858bc4c4e70219b6163ac538fd96794fd4cce82e1b501fac2180d50352428e99b70064904cb8"
+
+[update]
+[update.modrinth]
+mod-id = "lCEmlD3q"
+version = "C1TSFFaK"

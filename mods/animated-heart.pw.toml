@@ -1,0 +1,13 @@
+name = "Animated Hearts"
+filename = "AnimatedHearts-2.4.0-Fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/r6I4V7U1/versions/seV9IioV/AnimatedHearts-2.4.0-Fabric.jar"
+hash-format = "sha512"
+hash = "3883866bc83baa78bcaaf091798ca4c45e592ebd84ab3c8f4e72f3eca5737b2b8b9df2aa07679d57685041545ac5039df3203a61da56127bb2c792aa8e65900e"
+
+[update]
+[update.modrinth]
+mod-id = "r6I4V7U1"
+version = "seV9IioV"

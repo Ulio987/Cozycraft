@@ -1,0 +1,13 @@
+name = "Redirected"
+filename = "redirected-2.0.1+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hhnR8xqU/versions/xNOeFaLu/redirected-2.0.1%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "cc5031afe6c46c38e528b1c73dd9e9fcddd578bd29e1dc171c5c365f197bcb8cf1eeef034dbb558a7ccaf0dbdf7c71368a20172006d45987b67ecb40d3c51e18"
+
+[update]
+[update.modrinth]
+mod-id = "hhnR8xqU"
+version = "xNOeFaLu"

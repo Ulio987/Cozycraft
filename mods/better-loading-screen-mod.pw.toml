@@ -1,0 +1,13 @@
+name = "Better loading screen"
+filename = "betterloadingscreen-1.3.0-26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AFr7Fm0h/versions/PBSpFvD9/betterloadingscreen-1.3.0-26.1.jar"
+hash-format = "sha512"
+hash = "b155eb19bc23b3104ada1468caf632ed81b34fbf30d2179431d72a560bd96103d37106c36ae2f1bc020489feefcc6d1828f1ae39bff13acefaea1beb18796175"
+
+[update]
+[update.modrinth]
+mod-id = "AFr7Fm0h"
+version = "PBSpFvD9"

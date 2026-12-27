@@ -1,0 +1,13 @@
+name = "Easy Elytra Takeoff"
+filename = "easyelytratakeoff-26.1.2-5.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/3hqwGCUB/versions/qpuFzgoL/easyelytratakeoff-26.1.2-5.0.jar"
+hash-format = "sha512"
+hash = "6f58e3c46f33970c2adee47affb4ca3e9cce5bae2303d9bbabf964952557192526f0891cb8da7731fd850468db8e700a6ccaba58a0aeb5e7f14744e133c53674"
+
+[update]
+[update.modrinth]
+mod-id = "3hqwGCUB"
+version = "qpuFzgoL"

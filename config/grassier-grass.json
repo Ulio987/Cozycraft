@@ -1,0 +1,30 @@
+{
+  "bladesPerBlock": 20,
+  "grassSparsity": 0.05,
+  "bladeHeight": 0.5,
+  "heightVariation": 1.0,
+  "bladeWidth": 1.3,
+  "renderRadius": 128,
+  "grassStyle": "SEGMENTED",
+  "grassPlantsAsBlades": true,
+  "renderLod": true,
+  "denseFlowers": false,
+  "bladeParticles": false,
+  "grassThroughSnow": true,
+  "shaderPackShadows": true,
+  "grassBrightness": 0.9,
+  "bladeHueJitterDegrees": 8.0,
+  "bladeGradientBottom": 0.85,
+  "bladeGradientTop": 1.0,
+  "bladeGradientCurve": 1.0,
+  "windSpeed": 100,
+  "windDirectionDegrees": 0.0,
+  "dynamicWind": true,
+  "dynamicWindSpeedLimit": 0.75,
+  "plantBlacklist": [
+    "minecraft:sea_pickle",
+    "minecraft:seagrass",
+    "minecraft:tall_seagrass"
+  ],
+  "plantWhitelist": []
+}
